@@ -18,9 +18,9 @@
     "group": ""
   },
   "16:10 Support": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "HUD / HUD Controls",
+    "tab": "HUD",
+    "section": "HUD Controls",
     "group": ""
   },
   "1st": {
@@ -30,9 +30,9 @@
     "group": ""
   },
   "21:9 Stream Fix": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "HUD / HUD Controls",
+    "tab": "HUD",
+    "section": "HUD Controls",
     "group": ""
   },
   "25%": {
@@ -54,9 +54,9 @@
     "group": ""
   },
   "4:3 Support": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "HUD / HUD Controls",
+    "tab": "HUD",
+    "section": "HUD Controls",
     "group": ""
   },
   "65%": {
@@ -240,21 +240,27 @@
     "group": ""
   },
   "Adds a High Elo tab and author badges to the build browser using a third-party live feed.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "Adds a STAT button on profile rows that opens Statlocker for that account.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "HUD / HUD Controls",
+    "tab": "HUD",
+    "section": "HUD Controls",
+    "group": ""
+  },
+  "Adds a soft dark shadow around hitmarker lines. Crit glow takes priority unless Hide Crit Glow is enabled.": {
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "Adjust horizontal position of the in-game chat.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "Adjust horizontal position of the player healthbar.": {
@@ -264,33 +270,33 @@
     "group": ""
   },
   "Adjust opacity of the player healthbar.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "Adjust size of the in-game chat.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "Adjust size of the player healthbar.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "Adjust the in-game chat position and scale.": {
-    "breadcrumb": "UI",
-    "tab": "UI",
+    "breadcrumb": "HUD",
+    "tab": "HUD",
     "section": "",
     "group": ""
   },
   "Adjust vertical position of the in-game chat.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "Adjust vertical position of the player healthbar.": {
@@ -516,9 +522,9 @@
     "group": ""
   },
   "Append the selected build title after the build ID.": {
-    "breadcrumb": "UI / UI Controls / Show Build ID",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Overlay",
+    "tab": "Overlay",
+    "section": "",
     "group": ""
   },
   "Apply": {
@@ -600,21 +606,15 @@
     "group": ""
   },
   "Automatically selects Lane Preference: With Party for matchmaking.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "HUD / HUD Controls",
+    "tab": "HUD",
+    "section": "HUD Controls",
     "group": ""
   },
   "Available": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
-    "group": ""
-  },
-  "BHOP UI": {
-    "breadcrumb": "MOG / Gamemodes",
-    "tab": "MOG",
-    "section": "Gamemodes",
     "group": ""
   },
   "BR Portuguese": {
@@ -672,9 +672,9 @@
     "group": ""
   },
   "Behavior Summary": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "HUD / HUD Controls",
+    "tab": "HUD",
+    "section": "HUD Controls",
     "group": ""
   },
   "Belarusian": {
@@ -720,9 +720,9 @@
     "group": ""
   },
   "Better Builds": {
-    "breadcrumb": "Shop / Shop Display",
+    "breadcrumb": "Shop / Shop Stats",
     "tab": "Shop",
-    "section": "Shop Display",
+    "section": "Shop Stats",
     "group": ""
   },
   "Better Item Cooldowns": {
@@ -1050,21 +1050,21 @@
     "group": ""
   },
   "Centered ESC Menu": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "HUD / HUD Controls",
+    "tab": "HUD",
+    "section": "HUD Controls",
     "group": ""
   },
   "Centered Friends List": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Config / Game & Interface",
+    "tab": "Config",
+    "section": "Game & Interface",
     "group": ""
   },
   "Centers ESC menu elements to make them easier to access.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "HUD / HUD Controls",
+    "tab": "HUD",
+    "section": "HUD Controls",
     "group": ""
   },
   "Centers friends list area in ESC menu.": {
@@ -1074,9 +1074,9 @@
     "group": ""
   },
   "Centers the friends list area within the ESC menu.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Change Log": {
@@ -1095,12 +1095,6 @@
     "breadcrumb": "Config / General",
     "tab": "Config",
     "section": "General",
-    "group": ""
-  },
-  "Changes urn color to know which side is favored, green for your team, red for the enemy.": {
-    "breadcrumb": "Minimap / Minimap",
-    "tab": "Minimap",
-    "section": "Minimap",
     "group": ""
   },
   "Changes:": {
@@ -1122,8 +1116,8 @@
     "group": ""
   },
   "Chat": {
-    "breadcrumb": "UI",
-    "tab": "UI",
+    "breadcrumb": "HUD",
+    "tab": "HUD",
     "section": "",
     "group": ""
   },
@@ -1131,12 +1125,6 @@
     "breadcrumb": "Config / Meta Settings",
     "tab": "Config",
     "section": "Meta Settings",
-    "group": ""
-  },
-  "Check out our site to join": {
-    "breadcrumb": "MOG",
-    "tab": "MOG",
-    "section": "",
     "group": ""
   },
   "Chinese": {
@@ -1158,9 +1146,9 @@
     "group": ""
   },
   "Choose a preset color wash for minimap icons.": {
-    "breadcrumb": "Minimap / Base",
-    "tab": "Minimap",
-    "section": "Base",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Choose a preset color wash for the bottom ability bar.": {
@@ -1266,9 +1254,9 @@
     "group": ""
   },
   "Cleans up the visuals of the shop stats display without changing the rest of the shop.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "Cleans up visuals of abilities significantly to reduce clutter.": {
@@ -1475,12 +1463,6 @@
     "section": "Player",
     "group": ""
   },
-  "Combat Status": {
-    "breadcrumb": "Crosshair",
-    "tab": "Crosshair",
-    "section": "",
-    "group": ""
-  },
   "Commission": {
     "breadcrumb": "Support",
     "tab": "Support",
@@ -1677,12 +1659,6 @@
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
-    "group": ""
-  },
-  "Crate Routes": {
-    "breadcrumb": "Minimap / Map References",
-    "tab": "Minimap",
-    "section": "Map References",
     "group": ""
   },
   "Crates": {
@@ -2028,9 +2004,9 @@
     "group": ""
   },
   "Default Hero": {
-    "breadcrumb": "Config / Meta Settings",
-    "tab": "Config",
-    "section": "Meta Settings",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Default difficulty when opening games.": {
@@ -2148,8 +2124,8 @@
     "group": ""
   },
   "Display & Screen": {
-    "breadcrumb": "Customize",
-    "tab": "Customize",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -2243,28 +2219,10 @@
     "section": "",
     "group": ""
   },
-  "Dump Tree": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
-    "group": ""
-  },
-  "Dump the live panel tree to the console log for the offline profiler. Requires HUD context; save your console log afterwards.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
-    "group": ""
-  },
-  "Dumped to console log": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
   "Duration": {
-    "breadcrumb": "Shop / Quick Buy",
+    "breadcrumb": "Shop / Quick Buy in Shop",
     "tab": "Shop",
-    "section": "Quick Buy",
+    "section": "Quick Buy in Shop",
     "group": ""
   },
   "ERROR: Invalid String": {
@@ -2357,12 +2315,6 @@
     "section": "Top Bar",
     "group": ""
   },
-  "Enemy V2": {
-    "breadcrumb": "Healthbar",
-    "tab": "Healthbar",
-    "section": "",
-    "group": ""
-  },
   "Enemy healthbar enhancements.": {
     "breadcrumb": "Healthbar",
     "tab": "Healthbar",
@@ -2376,9 +2328,9 @@
     "group": ""
   },
   "Enhanced": {
-    "breadcrumb": "Healthbar / Enemy V2",
-    "tab": "Healthbar",
-    "section": "Enemy V2",
+    "breadcrumb": "Shop / Quick Buy",
+    "tab": "Shop",
+    "section": "Quick Buy",
     "group": ""
   },
   "Enhanced Count": {
@@ -2387,13 +2339,13 @@
     "section": "Quick Buy",
     "group": ""
   },
-  "Enhanced V2 enemy healthbar visuals and readability.": {
-    "breadcrumb": "Healthbar / Enemy V2",
-    "tab": "Healthbar",
-    "section": "Enemy V2",
+  "Enter a complete HEX color, such as #AABBCC.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
-  "Enter a complete HEX color, such as #AABBCC.": {
+  "Enter a number.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -2627,12 +2579,6 @@
     "section": "Damage Numbers",
     "group": ""
   },
-  "For custom BHop gamemode UI changes.": {
-    "breadcrumb": "MOG / Gamemodes",
-    "tab": "MOG",
-    "section": "Gamemodes",
-    "group": ""
-  },
   "Force Testing Tools": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -2640,15 +2586,15 @@
     "group": ""
   },
   "Forcibly hides testing tools at all times.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Forcibly shows testing tools at all times.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Fountain Size": {
@@ -2724,9 +2670,9 @@
     "group": ""
   },
   "Gamemodes": {
-    "breadcrumb": "MOG / Gamemodes",
-    "tab": "MOG",
-    "section": "Gamemodes",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Games": {
@@ -3120,9 +3066,9 @@
     "group": ""
   },
   "Hide Testing Tools": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Hide Top Bar Background": {
@@ -3432,9 +3378,9 @@
     "group": ""
   },
   "Improve Ability Stacks": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "Improved Hint": {
@@ -3672,9 +3618,9 @@
     "group": ""
   },
   "Lane with Party": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "HUD / HUD Controls",
+    "tab": "HUD",
+    "section": "HUD Controls",
     "group": ""
   },
   "Language": {
@@ -3725,28 +3671,16 @@
     "section": "",
     "group": ""
   },
-  "Left Bridge Buff Timer": {
-    "breadcrumb": "Customize",
-    "tab": "Customize",
-    "section": "",
-    "group": ""
-  },
   "Legacy Durations": {
     "breadcrumb": "HUD",
     "tab": "HUD",
     "section": "",
     "group": ""
   },
-  "Legacy souls-per-minute, unspent-souls and fortitude widgets are inactive. The editor does not enable unfinished renderers.": {
+  "Level": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
-    "group": ""
-  },
-  "Level": {
-    "breadcrumb": "Healthbar / Enemy V2",
-    "tab": "Healthbar",
-    "section": "Enemy V2",
     "group": ""
   },
   "Light": {
@@ -3857,24 +3791,6 @@
     "section": "",
     "group": ""
   },
-  "MOG": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
-  "MOG is Deadlock's first custom gamemode community server network.": {
-    "breadcrumb": "MOG",
-    "tab": "MOG",
-    "section": "",
-    "group": ""
-  },
-  "MOGLOCK": {
-    "breadcrumb": "MOG",
-    "tab": "MOG",
-    "section": "",
-    "group": ""
-  },
   "Magazine indicator": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -3923,6 +3839,12 @@
     "section": "",
     "group": ""
   },
+  "Map Tint": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Mark disabled abilities and active items with a red cross.": {
     "breadcrumb": "HUD",
     "tab": "HUD",
@@ -3966,9 +3888,9 @@
     "group": ""
   },
   "Max Notifications": {
-    "breadcrumb": "Shop / Quick Buy",
+    "breadcrumb": "Shop / Quick Buy in Shop",
     "tab": "Shop",
-    "section": "Quick Buy",
+    "section": "Quick Buy in Shop",
     "group": ""
   },
   "Max Size": {
@@ -4014,8 +3936,8 @@
     "group": ""
   },
   "Menu Layout": {
-    "breadcrumb": "Customize",
-    "tab": "Customize",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -4026,9 +3948,9 @@
     "group": ""
   },
   "Menu when you receive a punishment for breaking game rules.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "HUD / HUD Controls",
+    "tab": "HUD",
+    "section": "HUD Controls",
     "group": ""
   },
   "Meta Settings": {
@@ -4116,9 +4038,9 @@
     "group": ""
   },
   "Minimalistic Pause": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Config / Game & Interface",
+    "tab": "Config",
+    "section": "Game & Interface",
     "group": ""
   },
   "Minimap": {
@@ -4236,9 +4158,9 @@
     "group": ""
   },
   "Move notifications around Rejuvenator and Scoreboard UI.": {
-    "breadcrumb": "Shop / Quick Buy",
+    "breadcrumb": "Shop / Quick Buy in Shop",
     "tab": "Shop",
-    "section": "Quick Buy",
+    "section": "Quick Buy in Shop",
     "group": ""
   },
   "Moves the Bridge Buff timer onto the bridge with two smaller centered copies.": {
@@ -4439,12 +4361,6 @@
     "section": "Quick Buy",
     "group": ""
   },
-  "Numbered reference routes for collecting crates on Midtown.": {
-    "breadcrumb": "Minimap / Map References",
-    "tab": "Minimap",
-    "section": "Map References",
-    "group": ""
-  },
   "Objective Damage": {
     "breadcrumb": "HUD / Top Bar",
     "tab": "HUD",
@@ -4530,8 +4446,8 @@
     "group": ""
   },
   "On-death Games": {
-    "breadcrumb": "Customize",
-    "tab": "Customize",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -4578,21 +4494,21 @@
     "group": ""
   },
   "Opacity of the underground tunnel overlay while Alt Zoom is active.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "Opacity of the underground tunnel overlay while Tab Zoom is active.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "Opacity of the underground tunnel overlay.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "Open": {
@@ -4691,12 +4607,6 @@
     "section": "",
     "group": ""
   },
-  "Other Screens": {
-    "breadcrumb": "Customize",
-    "tab": "Customize",
-    "section": "",
-    "group": ""
-  },
   "Outline": {
     "breadcrumb": "Overlay",
     "tab": "Overlay",
@@ -4721,12 +4631,6 @@
     "section": "Performance",
     "group": ""
   },
-  "Panel Tree Dump": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
-    "group": ""
-  },
   "Paste and apply an exported settings string": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -4740,21 +4644,15 @@
     "group": ""
   },
   "Per-Hero Popups": {
-    "breadcrumb": "Shop / Quick Buy",
+    "breadcrumb": "Shop / Quick Buy in Shop",
     "tab": "Shop",
-    "section": "Quick Buy",
+    "section": "Quick Buy in Shop",
     "group": ""
   },
   "Perf Debug": {
     "breadcrumb": "Dev / Performance",
     "tab": "Dev",
     "section": "Performance",
-    "group": ""
-  },
-  "Perform a dry run of the build storage pipeline (switch hero, open shop, open popup) and dump tree to console. Requires HUD context.": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
     "group": ""
   },
   "Performance": {
@@ -4800,9 +4698,9 @@
     "group": ""
   },
   "Pin the stats panel to the left (default, like vanilla) or right side of the screen.": {
-    "breadcrumb": "UI / Player Stats",
-    "tab": "UI",
-    "section": "Player Stats",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Pink": {
@@ -5000,6 +4898,12 @@
   "Preview active": {
     "breadcrumb": "Settings",
     "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Preview direct Postimages image links in chat.": {
+    "breadcrumb": "HUD",
+    "tab": "HUD",
     "section": "",
     "group": ""
   },
@@ -5250,9 +5154,9 @@
     "group": ""
   },
   "Rejuvenator": {
-    "breadcrumb": "Shop / Quick Buy",
+    "breadcrumb": "Shop / Quick Buy in Shop",
     "tab": "Shop",
-    "section": "Quick Buy",
+    "section": "Quick Buy in Shop",
     "group": ""
   },
   "Rejuvenator HUD": {
@@ -5370,8 +5274,8 @@
     "group": ""
   },
   "Reminder Captions": {
-    "breadcrumb": "Customize",
-    "tab": "Customize",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -5388,8 +5292,8 @@
     "group": ""
   },
   "Render image URLs as images.": {
-    "breadcrumb": "HUD",
-    "tab": "HUD",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -5406,15 +5310,15 @@
     "group": ""
   },
   "Replaces quickbuy with the Enhanced Quickbuy standalone layout and queue summaries.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "Reposition": {
-    "breadcrumb": "Shop / Quick Buy",
+    "breadcrumb": "Shop / Quick Buy in Shop",
     "tab": "Shop",
-    "section": "Quick Buy",
+    "section": "Quick Buy in Shop",
     "group": ""
   },
   "Request a community preset": {
@@ -5426,12 +5330,6 @@
   "Request a custom feature or preset": {
     "breadcrumb": "Support",
     "tab": "Support",
-    "section": "",
-    "group": ""
-  },
-  "Request failed": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -5549,12 +5447,6 @@
     "section": "",
     "group": ""
   },
-  "Right Bridge Buff Timer": {
-    "breadcrumb": "Customize",
-    "tab": "Customize",
-    "section": "",
-    "group": ""
-  },
   "Right and down, smaller": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -5634,15 +5526,9 @@
     "group": ""
   },
   "Rotation": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
-  "Route Size": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
+    "breadcrumb": "Minimap / Minimap Location Text",
+    "tab": "Minimap",
+    "section": "Minimap Location Text",
     "group": ""
   },
   "Routes From Minute": {
@@ -5922,9 +5808,9 @@
     "group": ""
   },
   "Scoreboard": {
-    "breadcrumb": "Shop / Quick Buy",
+    "breadcrumb": "Shop / Quick Buy in Shop",
     "tab": "Shop",
-    "section": "Quick Buy",
+    "section": "Quick Buy in Shop",
     "group": ""
   },
   "Scoreboard Open": {
@@ -5952,9 +5838,9 @@
     "group": ""
   },
   "Seconds each notification stays visible.": {
-    "breadcrumb": "Shop / Quick Buy",
+    "breadcrumb": "Shop / Quick Buy in Shop",
     "tab": "Shop",
-    "section": "Quick Buy",
+    "section": "Quick Buy in Shop",
     "group": ""
   },
   "Section already at defaults.": {
@@ -5970,9 +5856,9 @@
     "group": ""
   },
   "See the recent purchases made in the game.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "See your view angle and speed.": {
@@ -6060,15 +5946,15 @@
     "group": ""
   },
   "Shifts the HUD for better visual support for 16:10 resolutions.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "HUD / HUD Controls",
+    "tab": "HUD",
+    "section": "HUD Controls",
     "group": ""
   },
   "Shifts the HUD for better visual support for 4:3 resolutions.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "HUD / HUD Controls",
+    "tab": "HUD",
+    "section": "HUD Controls",
     "group": ""
   },
   "Shop": {
@@ -6096,9 +5982,9 @@
     "group": ""
   },
   "Show Build ID": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Overlay",
+    "tab": "Overlay",
+    "section": "",
     "group": ""
   },
   "Show Compass": {
@@ -6192,9 +6078,9 @@
     "group": ""
   },
   "Show Testing Tools": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Show Text": {
@@ -6210,9 +6096,9 @@
     "group": ""
   },
   "Show Title": {
-    "breadcrumb": "UI / UI Controls / Show Build ID",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Overlay",
+    "tab": "Overlay",
+    "section": "",
     "group": ""
   },
   "Show a short caption when Deadlock For Dummies reminders play.": {
@@ -6245,6 +6131,12 @@
     "section": "Player",
     "group": ""
   },
+  "Show each team's average rank on the scoreboard (requires Show Player Ranks).": {
+    "breadcrumb": "HUD",
+    "tab": "HUD",
+    "section": "",
+    "group": ""
+  },
   "Show frames": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -6258,15 +6150,9 @@
     "group": ""
   },
   "Show if you are in combat or not.": {
-    "breadcrumb": "Crosshair",
-    "tab": "Crosshair",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
-    "group": ""
-  },
-  "Show level text on V2 enemy healthbars.": {
-    "breadcrumb": "Healthbar / Enemy V2",
-    "tab": "Healthbar",
-    "section": "Enemy V2",
     "group": ""
   },
   "Show negative modifiers (slow, antiheal, fire rate reduction...) next to the crosshair.": {
@@ -6281,12 +6167,6 @@
     "section": "",
     "group": ""
   },
-  "Show player ultimate indicators on V1 healthbars.": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
   "Show positive modifiers (resistances, fire rate, lifesteal...) next to the crosshair.": {
     "breadcrumb": "Crosshair / Active Stats",
     "tab": "Crosshair",
@@ -6294,9 +6174,9 @@
     "group": ""
   },
   "Show purchase notifications under each hero's portrait instead of in the center.": {
-    "breadcrumb": "Shop / Quick Buy",
+    "breadcrumb": "Shop / Quick Buy in Shop",
     "tab": "Shop",
-    "section": "Quick Buy",
+    "section": "Quick Buy in Shop",
     "group": ""
   },
   "Show rank badges on the top bar and escape menu player list.": {
@@ -6329,10 +6209,10 @@
     "section": "",
     "group": ""
   },
-  "Show the UnitInfo panel on V2 enemy healthbars.": {
-    "breadcrumb": "Healthbar / Enemy V2",
-    "tab": "Healthbar",
-    "section": "Enemy V2",
+  "Show testing tools in the hideout practice area.": {
+    "breadcrumb": "Config / Game & Interface",
+    "tab": "Config",
+    "section": "Game & Interface",
     "group": ""
   },
   "Show the estimated time for unsecured souls to dissapear.": {
@@ -6342,9 +6222,9 @@
     "group": ""
   },
   "Show the in-game chat panel.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "Show the performance overlay HUD in-game.": {
@@ -6354,9 +6234,9 @@
     "group": ""
   },
   "Show the ultimate indicator for V1 healthbars.": {
-    "breadcrumb": "Healthbar / Enemy",
-    "tab": "Healthbar",
-    "section": "Enemy",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Show the underground tunnel overlay while Alt Zoom is active.": {
@@ -6444,9 +6324,9 @@
     "group": ""
   },
   "Shows item buy notifications from recent purchases.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "Shows item cooldowns near crosshair for easier readability.": {
@@ -6485,28 +6365,16 @@
     "section": "",
     "group": ""
   },
-  "Shows the individual player souls per minute on scoreboard and the team in the top bar.": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
   "Shows the individual player's objective damage in the top bar.": {
     "breadcrumb": "HUD / Top Bar",
     "tab": "HUD",
     "section": "Top Bar",
     "group": ""
   },
-  "Shows the individual player's unspent souls in the top bar.": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
   "Shows your build information always for content creators": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "Shows your character in the shop menu.": {
@@ -6522,9 +6390,9 @@
     "group": ""
   },
   "Side": {
-    "breadcrumb": "UI / Player Stats",
-    "tab": "UI",
-    "section": "Player Stats",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Significantly improve visibility of target reticle and highlight for execute ranges (Shiv).": {
@@ -6618,9 +6486,9 @@
     "group": ""
   },
   "Slight adjustments to the HUD for better streaming output.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "HUD / HUD Controls",
+    "tab": "HUD",
+    "section": "HUD Controls",
     "group": ""
   },
   "Small": {
@@ -6698,12 +6566,6 @@
   "Souls": {
     "breadcrumb": "Customize",
     "tab": "Customize",
-    "section": "",
-    "group": ""
-  },
-  "Souls Per Minute": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -6840,9 +6702,9 @@
     "group": ""
   },
   "Statlocker": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "HUD / HUD Controls",
+    "tab": "HUD",
+    "section": "HUD Controls",
     "group": ""
   },
   "Stats": {
@@ -7001,6 +6863,12 @@
     "section": "",
     "group": ""
   },
+  "Team Average Rank": {
+    "breadcrumb": "Customize",
+    "tab": "Customize",
+    "section": "",
+    "group": ""
+  },
   "Temporarily cycle presets and observe HUD errors. Stop or completion restores settings; does not verify rendering or gameplay.": {
     "breadcrumb": "Dev / Testing & Diagnostics",
     "tab": "Dev",
@@ -7050,9 +6918,9 @@
     "group": ""
   },
   "Testing Tools": {
-    "breadcrumb": "Customize",
-    "tab": "Customize",
-    "section": "",
+    "breadcrumb": "Config / Game & Interface",
+    "tab": "Config",
+    "section": "Game & Interface",
     "group": ""
   },
   "Testing tools appear in hero testing. Their visibility is configurable; their native layout has no position settings.": {
@@ -7140,9 +7008,9 @@
     "group": ""
   },
   "The hero you automatically switch to on launch or after saving..": {
-    "breadcrumb": "Config / Meta Settings",
-    "tab": "Config",
-    "section": "Meta Settings",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "The icon that replaces your crosshair when reloading.": {
@@ -7194,9 +7062,9 @@
     "group": ""
   },
   "The popups that appear when getting a kill or CCing an enemy or healing an ally": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "The preset changed while saving. Save again.": {
@@ -7260,9 +7128,9 @@
     "group": ""
   },
   "The world blur behind player names in the top bar.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "Theme": {
@@ -7320,9 +7188,9 @@
     "group": ""
   },
   "This is a lightweight version with significant FPS improvements but requires a seperate file for filters.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "This is a mod designed to give you complete freedom over your game.": {
@@ -7386,9 +7254,9 @@
     "group": ""
   },
   "Timed audio reminders from Deadlock For Dummies.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "Timeout (8s)": {
@@ -7413,6 +7281,12 @@
     "breadcrumb": "Audio / Minimap Reminder",
     "tab": "Audio",
     "section": "Minimap Reminder",
+    "group": ""
+  },
+  "Tints the native minimap canvas, including lane colors.": {
+    "breadcrumb": "Minimap / Base",
+    "tab": "Minimap",
+    "section": "Base",
     "group": ""
   },
   "Today": {
@@ -7572,15 +7446,15 @@
     "group": ""
   },
   "UI": {
-    "breadcrumb": "UI",
-    "tab": "UI",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
   "UI Controls": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "UNSECURED": {
@@ -7602,9 +7476,9 @@
     "group": ""
   },
   "Ult Indicator": {
-    "breadcrumb": "Healthbar / Enemy V2",
-    "tab": "Healthbar",
-    "section": "Enemy V2",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Ultimate Cooldowns": {
@@ -7679,12 +7553,6 @@
     "section": "",
     "group": ""
   },
-  "Unspent Souls": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
   "Unsupported settings code. Update QOLLOCK and try again.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -7719,12 +7587,6 @@
     "breadcrumb": "Audio / Announcer",
     "tab": "Audio",
     "section": "Announcer",
-    "group": ""
-  },
-  "Urn Colors": {
-    "breadcrumb": "Minimap / Minimap",
-    "tab": "Minimap",
-    "section": "Minimap",
     "group": ""
   },
   "Urn Difference": {
@@ -7770,14 +7632,14 @@
     "group": ""
   },
   "Use the compact minimalistic pause screen instead of the default large one.": {
-    "breadcrumb": "UI / UI Controls",
-    "tab": "UI",
-    "section": "UI Controls",
+    "breadcrumb": "Config / Game & Interface",
+    "tab": "Config",
+    "section": "Game & Interface",
     "group": ""
   },
   "V2 enemy healthbar enhancements.": {
-    "breadcrumb": "Healthbar",
-    "tab": "Healthbar",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -8112,12 +7974,6 @@
     "group": ""
   },
   "info": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
-  "moglock.gg": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
