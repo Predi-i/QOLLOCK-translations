@@ -3750,8 +3750,8 @@
     "group": ""
   },
   "Loading personal presets...": {
-    "breadcrumb": "Presets",
-    "tab": "Presets",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -4224,8 +4224,8 @@
     "group": ""
   },
   "New Preset": {
-    "breadcrumb": "Presets",
-    "tab": "Presets",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -4668,8 +4668,8 @@
     "group": ""
   },
   "Personal Presets": {
-    "breadcrumb": "Presets",
-    "tab": "Presets",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -4842,8 +4842,8 @@
     "group": ""
   },
   "Preset name": {
-    "breadcrumb": "Presets",
-    "tab": "Presets",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -4923,6 +4923,12 @@
     "breadcrumb": "Config / Meta Settings",
     "tab": "Config",
     "section": "Meta Settings",
+    "group": ""
+  },
+  "Previous settings": {
+    "breadcrumb": "Presets",
+    "tab": "Presets",
+    "section": "",
     "group": ""
   },
   "Profile and Profile Card": {
@@ -5399,6 +5405,12 @@
     "section": "",
     "group": ""
   },
+  "Restore previous": {
+    "breadcrumb": "Presets",
+    "tab": "Presets",
+    "section": "",
+    "group": ""
+  },
   "Restore the change canceled by Undo.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -5768,6 +5780,12 @@
   "Save your current settings under a name, then load them whenever you need.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Saved automatically before your last preset change.": {
+    "breadcrumb": "Presets",
+    "tab": "Presets",
     "section": "",
     "group": ""
   },
