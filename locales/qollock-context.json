@@ -485,6 +485,12 @@
     "section": "",
     "group": ""
   },
+  "Ammo Visual": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "An always visible zipline boost overlay.": {
     "breadcrumb": "Overlay",
     "tab": "Overlay",
@@ -1145,6 +1151,12 @@
     "section": "Stamina",
     "group": ""
   },
+  "Choose a preset color for the ammo visual, independent from the ammo text color.": {
+    "breadcrumb": "Crosshair / Ammo",
+    "tab": "Crosshair",
+    "section": "Ammo",
+    "group": ""
+  },
   "Choose a preset color wash for minimap icons.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -1185,6 +1197,12 @@
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
+    "group": ""
+  },
+  "Choose the ammo visual's look: the default curved ring or a flat bar.": {
+    "breadcrumb": "Crosshair / Ammo",
+    "tab": "Crosshair",
+    "section": "Ammo",
     "group": ""
   },
   "Choose the keyboard overlay appearance.": {
@@ -2553,6 +2571,12 @@
     "breadcrumb": "Arcade / Games",
     "tab": "Arcade",
     "section": "Games",
+    "group": ""
+  },
+  "Flat Bar": {
+    "breadcrumb": "Crosshair / Ammo",
+    "tab": "Crosshair",
+    "section": "Ammo",
     "group": ""
   },
   "Flip": {
@@ -6797,6 +6821,12 @@
     "section": "",
     "group": ""
   },
+  "Style": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Stylized Alternative": {
     "breadcrumb": "Crosshair / Ammo",
     "tab": "Crosshair",
@@ -7740,6 +7770,18 @@
     "group": ""
   },
   "Visual": {
+    "breadcrumb": "Crosshair / Ammo",
+    "tab": "Crosshair",
+    "section": "Ammo",
+    "group": ""
+  },
+  "Visual Color": {
+    "breadcrumb": "Crosshair / Ammo",
+    "tab": "Crosshair",
+    "section": "Ammo",
+    "group": ""
+  },
+  "Visual Style": {
     "breadcrumb": "Crosshair / Ammo",
     "tab": "Crosshair",
     "section": "Ammo",
