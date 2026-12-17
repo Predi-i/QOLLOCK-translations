@@ -1625,6 +1625,12 @@
     "section": "",
     "group": ""
   },
+  "Copy these console commands to clipboard.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Coral": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -2403,6 +2409,12 @@
     "breadcrumb": "Dev / In-Game Benchmarks",
     "tab": "Dev",
     "section": "In-Game Benchmarks",
+    "group": ""
+  },
+  "Export Commands": {
+    "breadcrumb": "Console / Export Commands",
+    "tab": "Console",
+    "section": "Export Commands",
     "group": ""
   },
   "Export Settings": {
@@ -4410,9 +4422,9 @@
     "group": ""
   },
   "Off": {
-    "breadcrumb": "Console",
+    "breadcrumb": "Console / Export Commands",
     "tab": "Console",
-    "section": "",
+    "section": "Export Commands",
     "group": ""
   },
   "Offensive Active": {
@@ -4434,9 +4446,9 @@
     "group": ""
   },
   "On": {
-    "breadcrumb": "Console",
+    "breadcrumb": "Console / Export Commands",
     "tab": "Console",
-    "section": "",
+    "section": "Export Commands",
     "group": ""
   },
   "On Ability Upgrade": {
@@ -6738,9 +6750,9 @@
     "group": ""
   },
   "Statistics": {
-    "breadcrumb": "Console",
+    "breadcrumb": "Console / Export Commands",
     "tab": "Console",
-    "section": "",
+    "section": "Export Commands",
     "group": ""
   },
   "Statlocker": {
