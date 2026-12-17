@@ -1223,6 +1223,18 @@
     "section": "Announcer",
     "group": ""
   },
+  "Choose which sound plays when you kill an enemy hero. Pick Custom to use a pack made with the QOL Lock Audio Pack Builder.": {
+    "breadcrumb": "Audio / Announcer",
+    "tab": "Audio",
+    "section": "Announcer",
+    "group": ""
+  },
+  "Choose which sound plays when you land a hit. Pick Custom to use a pack made with the QOL Lock Audio Pack Builder.": {
+    "breadcrumb": "Audio / Announcer",
+    "tab": "Audio",
+    "section": "Announcer",
+    "group": ""
+  },
   "Circle": {
     "breadcrumb": "Crosshair / Reloading",
     "tab": "Crosshair",
@@ -1383,6 +1395,12 @@
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
+    "group": ""
+  },
+  "CoD": {
+    "breadcrumb": "Audio / Announcer",
+    "tab": "Audio",
+    "section": "Announcer",
     "group": ""
   },
   "Collect HUD observations, named manifest checks and recorded errors once. Copies the report; does not prove all features work.": {
@@ -1739,6 +1757,12 @@
     "section": "",
     "group": ""
   },
+  "Crit Sway Multiplier": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Crosshair": {
     "breadcrumb": "Customize",
     "tab": "Customize",
@@ -1800,9 +1824,9 @@
     "group": ""
   },
   "Custom": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
+    "breadcrumb": "Audio / Announcer",
+    "tab": "Audio",
+    "section": "Announcer",
     "group": ""
   },
   "Custom Hit Marker": {
@@ -3233,6 +3257,12 @@
     "section": "",
     "group": ""
   },
+  "Hitsound": {
+    "breadcrumb": "Audio / Announcer",
+    "tab": "Audio",
+    "section": "Announcer",
+    "group": ""
+  },
   "Hooks: {passed}/{total} OK, {failed} failed, {errors} errors, {unchecked} unchecked{incomplete}": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -3635,6 +3665,12 @@
     "section": "",
     "group": ""
   },
+  "Killsound": {
+    "breadcrumb": "Audio / Announcer",
+    "tab": "Audio",
+    "section": "Announcer",
+    "group": ""
+  },
   "Klutz's Bar": {
     "breadcrumb": "Healthbar / Player",
     "tab": "Healthbar",
@@ -3705,6 +3741,18 @@
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
+    "group": ""
+  },
+  "Legacy": {
+    "breadcrumb": "Crosshair / Ammo",
+    "tab": "Crosshair",
+    "section": "Ammo",
+    "group": ""
+  },
+  "Legacy Alt": {
+    "breadcrumb": "Crosshair / Ammo",
+    "tab": "Crosshair",
+    "section": "Ammo",
     "group": ""
   },
   "Legacy Durations": {
@@ -3846,6 +3894,18 @@
     "group": ""
   },
   "Main Menu Cards": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Make your own Hitsound with the QOL Lock Audio Pack Builder (up to 100 clips)": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Make your own Killsound with the QOL Lock Audio Pack Builder (up to 100 clips)": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -4085,6 +4145,12 @@
     "section": "",
     "group": ""
   },
+  "Minimap Hero Health": {
+    "breadcrumb": "Minimap / Addons",
+    "tab": "Minimap",
+    "section": "Addons",
+    "group": ""
+  },
   "Minimap Location Text": {
     "breadcrumb": "Customize",
     "tab": "Customize",
@@ -4221,6 +4287,24 @@
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
+    "group": ""
+  },
+  "Mute": {
+    "breadcrumb": "Audio / Announcer",
+    "tab": "Audio",
+    "section": "Announcer",
+    "group": ""
+  },
+  "Mute every Deadlock For Dummies reminder sound. Turn off Mute on a reminder to hear just that one.": {
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
+    "group": ""
+  },
+  "Mute the sound for this reminder. Its caption still shows.": {
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
     "group": ""
   },
   "My config": {
@@ -4391,6 +4475,18 @@
     "section": "",
     "group": ""
   },
+  "Note": {
+    "breadcrumb": "Audio / Announcer",
+    "tab": "Audio",
+    "section": "Announcer",
+    "group": ""
+  },
+  "Notes": {
+    "breadcrumb": "Audio / Announcer",
+    "tab": "Audio",
+    "section": "Announcer",
+    "group": ""
+  },
   "Notify your teammates in chat about how close you are to a quickbuy purchase.": {
     "breadcrumb": "Shop / Quick Buy",
     "tab": "Shop",
@@ -4437,12 +4533,6 @@
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
-    "group": ""
-  },
-  "Old": {
-    "breadcrumb": "Crosshair / Ammo",
-    "tab": "Crosshair",
-    "section": "Ammo",
     "group": ""
   },
   "On": {
@@ -4763,6 +4853,18 @@
     "section": "Games",
     "group": ""
   },
+  "Play a sound each time you land a hit.": {
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
+    "group": ""
+  },
+  "Play a sound when you kill an enemy hero.": {
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
+    "group": ""
+  },
   "Play an audio reminder to remember to look at the minimap.": {
     "breadcrumb": "Audio",
     "tab": "Audio",
@@ -5039,6 +5141,12 @@
     "section": "",
     "group": ""
   },
+  "Quake 3": {
+    "breadcrumb": "Audio / Announcer",
+    "tab": "Audio",
+    "section": "Announcer",
+    "group": ""
+  },
   "Quick Buy": {
     "breadcrumb": "HUD / Shop",
     "tab": "HUD",
@@ -5073,6 +5181,12 @@
     "breadcrumb": "Crosshair / Damage Numbers",
     "tab": "Crosshair",
     "section": "Damage Numbers",
+    "group": ""
+  },
+  "Random Sway Direction": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Randomly opens an enabled arcade game while dead.": {
@@ -5469,6 +5583,12 @@
     "breadcrumb": "Config / Meta Settings",
     "tab": "Config",
     "section": "Meta Settings",
+    "group": ""
+  },
+  "Retro": {
+    "breadcrumb": "Audio / Announcer",
+    "tab": "Audio",
+    "section": "Announcer",
     "group": ""
   },
   "Retry save": {
@@ -5945,6 +6065,18 @@
     "section": "",
     "group": ""
   },
+  "Set how loud the hitsound is.": {
+    "breadcrumb": "Audio / Announcer",
+    "tab": "Audio",
+    "section": "Announcer",
+    "group": ""
+  },
+  "Set how loud the killsound is.": {
+    "breadcrumb": "Audio / Announcer",
+    "tab": "Audio",
+    "section": "Announcer",
+    "group": ""
+  },
   "Settings": {
     "breadcrumb": "Config",
     "tab": "Config",
@@ -6329,6 +6461,12 @@
     "section": "",
     "group": ""
   },
+  "Shows a ring around each hero's minimap icon that shrinks as their health drops: green, then yellow below half, red below a quarter.": {
+    "breadcrumb": "Minimap / Addons",
+    "tab": "Minimap",
+    "section": "Addons",
+    "group": ""
+  },
   "Shows a visual indicator in the minimap of when Bridge Buffs will spawn.": {
     "breadcrumb": "Minimap / Minimap",
     "tab": "Minimap",
@@ -6629,6 +6767,12 @@
     "section": "",
     "group": ""
   },
+  "Sound": {
+    "breadcrumb": "Audio / Announcer",
+    "tab": "Audio",
+    "section": "Announcer",
+    "group": ""
+  },
   "Spacing": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -6839,7 +6983,7 @@
     "section": "",
     "group": ""
   },
-  "Stylized Alternative": {
+  "Stylized Alt": {
     "breadcrumb": "Crosshair / Ammo",
     "tab": "Crosshair",
     "section": "Ammo",
@@ -6882,6 +7026,36 @@
     "group": ""
   },
   "Swap": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Sway Angle": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Sway Distance": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Sway Duration": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Sway Hit Markers": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Sway Speed": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -7665,6 +7839,18 @@
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
+    "group": ""
+  },
+  "Use a different font for the current ammo number.": {
+    "breadcrumb": "Crosshair / Ammo",
+    "tab": "Crosshair",
+    "section": "Ammo",
+    "group": ""
+  },
+  "Use a different font for the max ammo number.": {
+    "breadcrumb": "Crosshair / Ammo",
+    "tab": "Crosshair",
+    "section": "Ammo",
     "group": ""
   },
   "Use a number from {min} to {max}.": {
