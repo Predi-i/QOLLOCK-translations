@@ -4265,6 +4265,12 @@
     "section": "Quick Buy in Shop",
     "group": ""
   },
+  "Moves each active item you buy to the slot you choose for it below, in every match.": {
+    "breadcrumb": "Dev / Testing & Diagnostics",
+    "tab": "Dev",
+    "section": "Testing & Diagnostics",
+    "group": ""
+  },
   "Moves the Bridge Buff timer onto the bridge with two smaller centered copies.": {
     "breadcrumb": "Minimap / Addons / Bridge Buff Timer",
     "tab": "Minimap",
@@ -5357,6 +5363,12 @@
     "section": "",
     "group": ""
   },
+  "Remember Active Item Slots": {
+    "breadcrumb": "Shop / Shop Stats",
+    "tab": "Shop",
+    "section": "Shop Stats",
+    "group": ""
+  },
   "Remind when big camps and Sinner's Sacrifice are spawning.": {
     "breadcrumb": "Audio / Announcer",
     "tab": "Audio",
@@ -5457,6 +5469,12 @@
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
+    "group": ""
+  },
+  "Replace on Conflict": {
+    "breadcrumb": "Shop / Shop Stats",
+    "tab": "Shop",
+    "section": "Shop Stats",
     "group": ""
   },
   "Replace preset \"{name}\"?": {
@@ -6815,6 +6833,12 @@
     "section": "Minimap",
     "group": ""
   },
+  "Spirit": {
+    "breadcrumb": "Shop / Spirit",
+    "tab": "Shop",
+    "section": "Spirit",
+    "group": ""
+  },
   "Spirit Lifesteal": {
     "breadcrumb": "Crosshair",
     "tab": "Crosshair",
@@ -7991,6 +8015,12 @@
     "section": "Ammo",
     "group": ""
   },
+  "Vitality": {
+    "breadcrumb": "Shop / Vitality",
+    "tab": "Shop",
+    "section": "Vitality",
+    "group": ""
+  },
   "Voice": {
     "breadcrumb": "Audio / Announcer",
     "tab": "Audio",
@@ -8039,6 +8069,12 @@
     "section": "Announcer",
     "group": ""
   },
+  "Weapon": {
+    "breadcrumb": "Shop / Weapon",
+    "tab": "Shop",
+    "section": "Weapon",
+    "group": ""
+  },
   "Weapon Damage": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -8073,6 +8109,12 @@
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
+    "group": ""
+  },
+  "When two items are set to the same slot, the newest purchase takes it. Off: the item already there keeps it.": {
+    "breadcrumb": "Shop / Shop Stats",
+    "tab": "Shop",
+    "section": "Shop Stats",
     "group": ""
   },
   "Which events cause a sound to play. Camps are one time, Buff is every 5 minutes.": {
