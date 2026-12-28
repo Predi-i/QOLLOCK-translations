@@ -641,6 +641,12 @@
     "section": "",
     "group": ""
   },
+  "Bar": {
+    "breadcrumb": "Minimap / Addons",
+    "tab": "Minimap",
+    "section": "Addons",
+    "group": ""
+  },
   "Base": {
     "breadcrumb": "Minimap / Base",
     "tab": "Minimap",
@@ -1139,6 +1145,12 @@
     "section": "",
     "group": ""
   },
+  "Choose a plain bar, or a ring or bar that turns from green to yellow to red as health drops.": {
+    "breadcrumb": "Minimap / Addons",
+    "tab": "Minimap",
+    "section": "Addons",
+    "group": ""
+  },
   "Choose a preset accent color for the player healthbar frame.": {
     "breadcrumb": "Healthbar / Player",
     "tab": "Healthbar",
@@ -1455,6 +1467,12 @@
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
+    "group": ""
+  },
+  "Colored Bar": {
+    "breadcrumb": "Minimap / Addons",
+    "tab": "Minimap",
+    "section": "Addons",
     "group": ""
   },
   "Colored Health": {
@@ -2961,6 +2979,12 @@
     "breadcrumb": "HUD / Shop",
     "tab": "HUD",
     "section": "Shop",
+    "group": ""
+  },
+  "Hero Health Style": {
+    "breadcrumb": "Minimap / Addons",
+    "tab": "Minimap",
+    "section": "Addons",
     "group": ""
   },
   "Hero Icon Size": {
@@ -5675,6 +5699,12 @@
     "section": "",
     "group": ""
   },
+  "Ring": {
+    "breadcrumb": "Minimap / Addons",
+    "tab": "Minimap",
+    "section": "Addons",
+    "group": ""
+  },
   "Rose": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -6479,12 +6509,6 @@
     "section": "",
     "group": ""
   },
-  "Shows a ring around each hero's minimap icon that shrinks as their health drops: green, then yellow below half, red below a quarter.": {
-    "breadcrumb": "Minimap / Addons",
-    "tab": "Minimap",
-    "section": "Addons",
-    "group": ""
-  },
   "Shows a visual indicator in the minimap of when Bridge Buffs will spawn.": {
     "breadcrumb": "Minimap / Minimap",
     "tab": "Minimap",
@@ -6531,6 +6555,12 @@
     "breadcrumb": "Console / Statistics",
     "tab": "Console",
     "section": "Statistics",
+    "group": ""
+  },
+  "Shows each hero's health on their minimap icon.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Shows item buy notifications from recent purchases.": {
