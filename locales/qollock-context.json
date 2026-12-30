@@ -1,8 +1,8 @@
 {
   "1": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   " (incomplete)": {
@@ -53,6 +53,12 @@
     "section": "",
     "group": ""
   },
+  "15 Hz": {
+    "breadcrumb": "Config / Game & Interface",
+    "tab": "Config",
+    "section": "Game & Interface",
+    "group": ""
+  },
   "16:10 Support": {
     "breadcrumb": "HUD / HUD Controls",
     "tab": "HUD",
@@ -60,9 +66,9 @@
     "group": ""
   },
   "1st": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "21:9 Stream Fix": {
@@ -72,21 +78,27 @@
     "group": ""
   },
   "25%": {
-    "breadcrumb": "Healthbar / Player",
+    "breadcrumb": "Healthbar",
     "tab": "Healthbar",
-    "section": "Player",
+    "section": "",
     "group": ""
   },
   "2nd": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
+    "group": ""
+  },
+  "30 Hz": {
+    "breadcrumb": "Config / Game & Interface",
+    "tab": "Config",
+    "section": "Game & Interface",
     "group": ""
   },
   "3rd": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "4:3 Support": {
@@ -95,16 +107,22 @@
     "section": "HUD Controls",
     "group": ""
   },
+  "60 Hz": {
+    "breadcrumb": "Config / Game & Interface",
+    "tab": "Config",
+    "section": "Game & Interface",
+    "group": ""
+  },
   "65%": {
-    "breadcrumb": "Healthbar / Player",
+    "breadcrumb": "Healthbar",
     "tab": "Healthbar",
-    "section": "Player",
+    "section": "",
     "group": ""
   },
   "75%": {
-    "breadcrumb": "Healthbar / Player",
+    "breadcrumb": "Healthbar",
     "tab": "Healthbar",
-    "section": "Player",
+    "section": "",
     "group": ""
   },
   "<blank name>": {
@@ -258,9 +276,9 @@
     "group": ""
   },
   "Accent Color": {
-    "breadcrumb": "Healthbar / Player",
+    "breadcrumb": "Healthbar",
     "tab": "Healthbar",
-    "section": "Player",
+    "section": "",
     "group": ""
   },
   "Accuracy:": {
@@ -312,15 +330,15 @@
     "group": ""
   },
   "Addons": {
-    "breadcrumb": "Minimap / Addons",
-    "tab": "Minimap",
-    "section": "Addons",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Adds a High MMR tab, author cards and shop build updates using a third-party live feed.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Adds a STAT button on profile rows that opens Statlocker for that account.": {
@@ -330,15 +348,15 @@
     "group": ""
   },
   "Adds a soft dark shadow around hitmarker lines. Crit glow takes priority unless Hide Crit Glow is enabled.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Adjust horizontal position of the in-game chat.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Adjust horizontal position of the player healthbar.": {
@@ -348,21 +366,21 @@
     "group": ""
   },
   "Adjust opacity of the player healthbar.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Adjust size of the in-game chat.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Adjust size of the player healthbar.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Adjust the in-game chat position and scale.": {
@@ -372,9 +390,9 @@
     "group": ""
   },
   "Adjust vertical position of the in-game chat.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Adjust vertical position of the player healthbar.": {
@@ -384,8 +402,8 @@
     "group": ""
   },
   "Advanced": {
-    "breadcrumb": "Crosshair",
-    "tab": "Crosshair",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -402,9 +420,9 @@
     "group": ""
   },
   "After recording, copy HUD transitions, callback timings, delivery delays and active task counts. This is not an FPS measurement.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "After recording, copy the class transitions and scoreboard event observations.": {
@@ -624,8 +642,8 @@
     "group": ""
   },
   "Arcade": {
-    "breadcrumb": "Arcade",
-    "tab": "Arcade",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -774,15 +792,15 @@
     "group": ""
   },
   "Bar": {
-    "breadcrumb": "Minimap / Addons",
+    "breadcrumb": "Minimap",
     "tab": "Minimap",
-    "section": "Addons",
+    "section": "",
     "group": ""
   },
   "Base": {
-    "breadcrumb": "Minimap / Base",
-    "tab": "Minimap",
-    "section": "Base",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Base Minimap": {
@@ -804,9 +822,9 @@
     "group": ""
   },
   "Bebop Sweeper": {
-    "breadcrumb": "Arcade / Games",
-    "tab": "Arcade",
-    "section": "Games",
+    "breadcrumb": "Overlay",
+    "tab": "Overlay",
+    "section": "",
     "group": ""
   },
   "Beep": {
@@ -828,15 +846,15 @@
     "group": ""
   },
   "Benchmark (Current Config)": {
-    "breadcrumb": "Dev / In-Game Benchmarks",
-    "tab": "Dev",
-    "section": "In-Game Benchmarks",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Benchmark (Expanded Config)": {
-    "breadcrumb": "Dev / In-Game Benchmarks",
-    "tab": "Dev",
-    "section": "In-Game Benchmarks",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Benchmark timeout": {
@@ -888,9 +906,9 @@
     "group": ""
   },
   "Better Builds": {
-    "breadcrumb": "Shop / Shop Stats",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Shop Stats",
+    "section": "",
     "group": ""
   },
   "Better Item Cooldowns": {
@@ -918,9 +936,9 @@
     "group": ""
   },
   "Big Camps + Sinners": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Big Number": {
@@ -996,15 +1014,15 @@
     "group": ""
   },
   "Bridge Buff Timer": {
-    "breadcrumb": "Minimap / Minimap",
+    "breadcrumb": "Minimap / Overlays",
     "tab": "Minimap",
-    "section": "Minimap",
+    "section": "Overlays",
     "group": ""
   },
   "Bridge Buffs": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
+    "breadcrumb": "Audio / Announcer",
+    "tab": "Audio",
+    "section": "Announcer",
     "group": ""
   },
   "Brown": {
@@ -1014,15 +1032,15 @@
     "group": ""
   },
   "Budhud": {
-    "breadcrumb": "Healthbar / Player",
+    "breadcrumb": "Healthbar",
     "tab": "Healthbar",
-    "section": "Player",
+    "section": "",
     "group": ""
   },
   "Buff": {
-    "breadcrumb": "Audio / Announcer",
-    "tab": "Audio",
-    "section": "Announcer",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Buff Delay": {
@@ -1260,9 +1278,9 @@
     "group": ""
   },
   "Captions": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Captions require the corresponding reminders. The caption renderer owns its layout.": {
@@ -1326,9 +1344,9 @@
     "group": ""
   },
   "Changes the element's transparency.": {
-    "breadcrumb": "Crosshair / Damage Numbers",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Damage Numbers",
+    "section": "",
     "group": ""
   },
   "Changes the visual theme used by the settings menu, modals, loader, and save menus.": {
@@ -1386,27 +1404,27 @@
     "group": ""
   },
   "Choose a plain bar, or a ring or bar that turns from green to yellow to red as health drops.": {
-    "breadcrumb": "Minimap / Addons",
+    "breadcrumb": "Minimap / Overlays",
     "tab": "Minimap",
-    "section": "Addons",
+    "section": "Overlays",
     "group": ""
   },
   "Choose a preset accent color for the player healthbar frame.": {
-    "breadcrumb": "Healthbar / Player",
+    "breadcrumb": "Healthbar",
     "tab": "Healthbar",
-    "section": "Player",
+    "section": "",
     "group": ""
   },
   "Choose a preset border color for stamina charge indicators.": {
-    "breadcrumb": "Crosshair / Stamina",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Stamina",
+    "section": "",
     "group": ""
   },
   "Choose a preset color for the ammo visual, independent from the ammo text color.": {
-    "breadcrumb": "Crosshair / Ammo",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Ammo",
+    "section": "",
     "group": ""
   },
   "Choose a preset color wash for minimap icons.": {
@@ -1434,9 +1452,9 @@
     "group": ""
   },
   "Choose a preset text color for the ammo display.": {
-    "breadcrumb": "Crosshair / Ammo",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Ammo",
+    "section": "",
     "group": ""
   },
   "Choose an element to edit its content, layout and appearance. Save keeps changes; Cancel discards the draft.": {
@@ -1452,9 +1470,9 @@
     "group": ""
   },
   "Choose the ammo visual's look: the default curved ring or a flat bar.": {
-    "breadcrumb": "Crosshair / Ammo",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Ammo",
+    "section": "",
     "group": ""
   },
   "Choose the keyboard overlay appearance.": {
@@ -1476,15 +1494,15 @@
     "group": ""
   },
   "Choose which sound plays when you kill an enemy hero. Pick Custom to use a pack made with the QOL Lock Audio Pack Builder.": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Choose which sound plays when you land a hit. Pick Custom to use a pack made with the QOL Lock Audio Pack Builder.": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Circle": {
@@ -1506,9 +1524,9 @@
     "group": ""
   },
   "Clean Indicators": {
-    "breadcrumb": "Crosshair / Damage Numbers",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Damage Numbers",
+    "section": "",
     "group": ""
   },
   "Clean Stacks": {
@@ -1554,9 +1572,9 @@
     "group": ""
   },
   "Cleans up the visuals of the shop stats display without changing the rest of the shop.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Shop",
+    "tab": "Shop",
+    "section": "",
     "group": ""
   },
   "Cleans up visuals of abilities significantly to reduce clutter.": {
@@ -1632,9 +1650,9 @@
     "group": ""
   },
   "Click to Notify": {
-    "breadcrumb": "Shop / Quick Buy",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Quick Buy",
+    "section": "",
     "group": ""
   },
   "Clip Size": {
@@ -1668,15 +1686,15 @@
     "group": ""
   },
   "CoD": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Collect HUD observations, named manifest checks and recorded errors once. Copies the report; does not prove all features work.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Collect unsecured souls in game; inspect size and offsets.": {
@@ -1686,9 +1704,9 @@
     "group": ""
   },
   "Color": {
-    "breadcrumb": "Crosshair / Stamina",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Stamina",
+    "section": "",
     "group": ""
   },
   "Color Warning": {
@@ -1728,9 +1746,9 @@
     "group": ""
   },
   "Colored Bar": {
-    "breadcrumb": "Minimap / Addons",
+    "breadcrumb": "Minimap",
     "tab": "Minimap",
-    "section": "Addons",
+    "section": "",
     "group": ""
   },
   "Colored Health": {
@@ -1770,9 +1788,9 @@
     "group": ""
   },
   "Combat Indicator": {
-    "breadcrumb": "Healthbar / Player",
+    "breadcrumb": "Healthbar",
     "tab": "Healthbar",
-    "section": "Player",
+    "section": "",
     "group": ""
   },
   "Commission": {
@@ -1818,9 +1836,9 @@
     "group": ""
   },
   "Complete minimap investigation": {
-    "breadcrumb": "Dev / In-Game Benchmarks",
-    "tab": "Dev",
-    "section": "In-Game Benchmarks",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Config": {
@@ -1884,9 +1902,9 @@
     "group": ""
   },
   "Controls how many enhanced quickbuy preview items are shown.": {
-    "breadcrumb": "Shop / Quick Buy",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Quick Buy",
+    "section": "",
     "group": ""
   },
   "Copied! {milliseconds}ms callbacks (Check ~)": {
@@ -1896,27 +1914,27 @@
     "group": ""
   },
   "Copy HUD state report": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Copy Logs": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Copy Manifest Report": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Copy QOLLock diagnostic logs to clipboard.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Copy failed; see the console log.": {
@@ -2028,8 +2046,8 @@
     "group": ""
   },
   "Crates": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
+    "breadcrumb": "Minimap",
+    "tab": "Minimap",
     "section": "",
     "group": ""
   },
@@ -2118,9 +2136,9 @@
     "group": ""
   },
   "Current Font": {
-    "breadcrumb": "Crosshair / Ammo",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Ammo",
+    "section": "",
     "group": ""
   },
   "Current Horizontal Offset": {
@@ -2154,9 +2172,9 @@
     "group": ""
   },
   "Custom": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Custom Hit Marker": {
@@ -2178,8 +2196,8 @@
     "group": ""
   },
   "Customizable Unsecured Souls": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
+    "breadcrumb": "HUD",
+    "tab": "HUD",
     "section": "",
     "group": ""
   },
@@ -2192,6 +2210,18 @@
   "Customize hit and critical markers while preserving native hit timing.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Customize reload indicator elements and estimated active reload cooldown.": {
+    "breadcrumb": "Dev / Diagnostics",
+    "tab": "Dev",
+    "section": "Diagnostics",
+    "group": ""
+  },
+  "Customize the position and scale of Quick Buy inside the shop.": {
+    "breadcrumb": "Shop",
+    "tab": "Shop",
     "section": "",
     "group": ""
   },
@@ -2238,9 +2268,9 @@
     "group": ""
   },
   "Cycle Presets": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "DAMAGE REPORT": {
@@ -2412,9 +2442,9 @@
     "group": ""
   },
   "Default difficulty when opening games.": {
-    "breadcrumb": "Arcade / Game Settings",
-    "tab": "Arcade",
-    "section": "Game Settings",
+    "breadcrumb": "Overlay",
+    "tab": "Overlay",
+    "section": "",
     "group": ""
   },
   "Default preset updated.": {
@@ -2424,14 +2454,14 @@
     "group": ""
   },
   "Defensive Active": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
+    "breadcrumb": "Crosshair",
+    "tab": "Crosshair",
     "section": "",
     "group": ""
   },
   "Defensive Passive": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
+    "breadcrumb": "Crosshair",
+    "tab": "Crosshair",
     "section": "",
     "group": ""
   },
@@ -2490,15 +2520,15 @@
     "group": ""
   },
   "Diagnostics": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Difficulty": {
-    "breadcrumb": "Arcade / Game Settings",
-    "tab": "Arcade",
-    "section": "Game Settings",
+    "breadcrumb": "Overlay",
+    "tab": "Overlay",
+    "section": "",
     "group": ""
   },
   "Ding to Check Minimap": {
@@ -2658,9 +2688,9 @@
     "group": ""
   },
   "Duration": {
-    "breadcrumb": "Shop / Quick Buy in Shop",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Quick Buy in Shop",
+    "section": "",
     "group": ""
   },
   "During this time, Better Build Browser will:\n1. check which builds are active and favorited on each hero\n2. update builds.blackmore.academy to match\n3. switch back to the hero you started on\nOnce the process starts, try not to touch your mouse or keyboard.": {
@@ -2712,9 +2742,9 @@
     "group": ""
   },
   "Easy": {
-    "breadcrumb": "Arcade / Game Settings",
-    "tab": "Arcade",
-    "section": "Game Settings",
+    "breadcrumb": "Overlay",
+    "tab": "Overlay",
+    "section": "",
     "group": ""
   },
   "Edit settings here; live HUD frames appear in a match or sandbox.": {
@@ -2730,9 +2760,9 @@
     "group": ""
   },
   "Elevation Markers": {
-    "breadcrumb": "Minimap / Addons",
+    "breadcrumb": "Minimap / Overlays",
     "tab": "Minimap",
-    "section": "Addons",
+    "section": "Overlays",
     "group": ""
   },
   "Enable": {
@@ -2748,9 +2778,9 @@
     "group": ""
   },
   "Enable sounds in arcade games.": {
-    "breadcrumb": "Arcade / Game Settings",
-    "tab": "Arcade",
-    "section": "Game Settings",
+    "breadcrumb": "Overlay",
+    "tab": "Overlay",
+    "section": "",
     "group": ""
   },
   "Enabled": {
@@ -2802,15 +2832,15 @@
     "group": ""
   },
   "Enhanced": {
-    "breadcrumb": "Shop / Quick Buy",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Quick Buy",
+    "section": "",
     "group": ""
   },
   "Enhanced Count": {
-    "breadcrumb": "Shop / Quick Buy",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Quick Buy",
+    "section": "",
     "group": ""
   },
   "Enter a complete HEX color, such as #AABBCC.": {
@@ -2838,8 +2868,8 @@
     "group": ""
   },
   "Estimated Active Reload Timer": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
+    "breadcrumb": "Crosshair",
+    "tab": "Crosshair",
     "section": "",
     "group": ""
   },
@@ -2862,9 +2892,9 @@
     "group": ""
   },
   "Expanded configuration investigation": {
-    "breadcrumb": "Dev / In-Game Benchmarks",
-    "tab": "Dev",
-    "section": "In-Game Benchmarks",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Export Commands": {
@@ -2909,6 +2939,12 @@
     "section": "",
     "group": ""
   },
+  "FPS Gain:": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "FPS Impact:": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -2916,9 +2952,9 @@
     "group": ""
   },
   "FPS investigation (Current Config)": {
-    "breadcrumb": "Dev / In-Game Benchmarks",
-    "tab": "Dev",
-    "section": "In-Game Benchmarks",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "FPS investigation (Expanded Config)": {
@@ -2957,6 +2993,12 @@
     "section": "",
     "group": ""
   },
+  "Failed to load this tab. Check console logs.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Failed to queue save request.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -2976,9 +3018,9 @@
     "group": ""
   },
   "Feature Test": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Feb": {
@@ -2988,9 +3030,9 @@
     "group": ""
   },
   "Fighting Game": {
-    "breadcrumb": "Healthbar / Player",
+    "breadcrumb": "Healthbar",
     "tab": "Healthbar",
-    "section": "Player",
+    "section": "",
     "group": ""
   },
   "Filters": {
@@ -3042,9 +3084,9 @@
     "group": ""
   },
   "Fixed Icon Size": {
-    "breadcrumb": "Minimap / Base",
+    "breadcrumb": "Minimap",
     "tab": "Minimap",
-    "section": "Base",
+    "section": "",
     "group": ""
   },
   "Flags:": {
@@ -3054,15 +3096,15 @@
     "group": ""
   },
   "Flappy Bat": {
-    "breadcrumb": "Arcade / Games",
-    "tab": "Arcade",
-    "section": "Games",
+    "breadcrumb": "Overlay",
+    "tab": "Overlay",
+    "section": "",
     "group": ""
   },
   "Flat Bar": {
-    "breadcrumb": "Crosshair / Ammo",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Ammo",
+    "section": "",
     "group": ""
   },
   "Flip": {
@@ -3072,9 +3114,9 @@
     "group": ""
   },
   "Flip each current toggle and observe HUD diagnostics. Restores settings afterward; does not verify rendering or gameplay.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Font": {
@@ -3084,9 +3126,9 @@
     "group": ""
   },
   "Font Size": {
-    "breadcrumb": "Crosshair / Damage Numbers",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Damage Numbers",
+    "section": "",
     "group": ""
   },
   "Force Testing Tools": {
@@ -3126,9 +3168,9 @@
     "group": ""
   },
   "Fountain Size": {
-    "breadcrumb": "Crosshair / Damage Numbers",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Damage Numbers",
+    "section": "",
     "group": ""
   },
   "Fountain-style damage number animation.": {
@@ -3192,15 +3234,15 @@
     "group": ""
   },
   "Game Audio": {
-    "breadcrumb": "Arcade / Game Settings",
-    "tab": "Arcade",
-    "section": "Game Settings",
+    "breadcrumb": "Overlay",
+    "tab": "Overlay",
+    "section": "",
     "group": ""
   },
   "Game Settings": {
-    "breadcrumb": "Arcade / Game Settings",
-    "tab": "Arcade",
-    "section": "Game Settings",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Gamemodes": {
@@ -3210,9 +3252,9 @@
     "group": ""
   },
   "Games": {
-    "breadcrumb": "Arcade / Games",
-    "tab": "Arcade",
-    "section": "Games",
+    "breadcrumb": "Overlay",
+    "tab": "Overlay",
+    "section": "",
     "group": ""
   },
   "General": {
@@ -3240,9 +3282,9 @@
     "group": ""
   },
   "Graves Trainer": {
-    "breadcrumb": "Arcade / Games",
-    "tab": "Arcade",
-    "section": "Games",
+    "breadcrumb": "Overlay",
+    "tab": "Overlay",
+    "section": "",
     "group": ""
   },
   "Green": {
@@ -3305,6 +3347,18 @@
     "section": "",
     "group": ""
   },
+  "HUD Optimization": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "HUD Refresh Rate Cap": {
+    "breadcrumb": "Config / Game & Interface",
+    "tab": "Config",
+    "section": "Game & Interface",
+    "group": ""
+  },
   "HUD changes applied, but saving failed. Retry save or close.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -3330,21 +3384,21 @@
     "group": ""
   },
   "HUD settings walkthrough": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "HUD state recording": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "HUD state report": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "HUD state report copied.": {
@@ -3354,9 +3408,9 @@
     "group": ""
   },
   "Hard": {
-    "breadcrumb": "Arcade / Game Settings",
-    "tab": "Arcade",
-    "section": "Game Settings",
+    "breadcrumb": "Overlay",
+    "tab": "Overlay",
+    "section": "",
     "group": ""
   },
   "Healing Amp": {
@@ -3372,15 +3426,15 @@
     "group": ""
   },
   "Healing Snacks": {
-    "breadcrumb": "Minimap / Map References",
+    "breadcrumb": "Minimap",
     "tab": "Minimap",
-    "section": "Map References",
+    "section": "",
     "group": ""
   },
   "Health Numbers": {
-    "breadcrumb": "Healthbar / Player",
+    "breadcrumb": "Healthbar",
     "tab": "Healthbar",
-    "section": "Player",
+    "section": "",
     "group": ""
   },
   "Health Regen": {
@@ -3437,10 +3491,16 @@
     "section": "Shop",
     "group": ""
   },
-  "Hero Health Style": {
-    "breadcrumb": "Minimap / Addons",
+  "Hero Health": {
+    "breadcrumb": "Minimap / Overlays",
     "tab": "Minimap",
-    "section": "Addons",
+    "section": "Overlays",
+    "group": ""
+  },
+  "Hero Health Style": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Hero Icon Size": {
@@ -3708,9 +3768,9 @@
     "group": ""
   },
   "Highlight regeneration in red for when in combat.": {
-    "breadcrumb": "Healthbar / Player",
+    "breadcrumb": "Healthbar",
     "tab": "Healthbar",
-    "section": "Player",
+    "section": "",
     "group": ""
   },
   "Highlighted abilities showing you what you should upgrade depending on build.": {
@@ -3744,9 +3804,9 @@
     "group": ""
   },
   "Hitsound": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Hooks: {passed}/{total} OK, {failed} failed, {errors} errors, {unchecked} unchecked{incomplete}": {
@@ -3858,15 +3918,15 @@
     "group": ""
   },
   "Icons": {
-    "breadcrumb": "Minimap / Base",
-    "tab": "Minimap",
-    "section": "Base",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Idle": {
-    "breadcrumb": "Dev / In-Game Benchmarks",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "In-Game Benchmarks",
+    "section": "Diagnostics",
     "group": ""
   },
   "If [[Auto-queue build]] is enabled in Deadlock's settings, Deadlock will automatically add your active build's items to the quickbuy queue at the start of a match. It also regenerates your quickbuy queue if you change your build within the first 20 seconds of a match.\nWhen [[Requeue quickbuy]] is set to [[On update]] or [[On change]], Better Build Browser will extend this behavior to continue for the entire match.\n- [[On update]] replaces the queue only when your active build is updated via [[Build updates]].\n- [[On change]] replaces the queue when you change your active build, including whenever [[On update]] would have replaced it.\nIf [[Auto-queue build]] is disabled in Deadlock's settings, [[Requeue quickbuy]] will do nothing.": {
@@ -3966,9 +4026,9 @@
     "group": ""
   },
   "Improve Ability Stacks": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Improved Hint": {
@@ -4008,15 +4068,21 @@
     "group": ""
   },
   "In-Game Benchmarks": {
-    "breadcrumb": "Dev / In-Game Benchmarks",
-    "tab": "Dev",
-    "section": "In-Game Benchmarks",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "In-Game Engine Audit": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "In-Shop Layout": {
+    "breadcrumb": "Shop",
+    "tab": "Shop",
+    "section": "",
     "group": ""
   },
   "Inactive Visuals": {
@@ -4067,6 +4133,12 @@
     "section": "",
     "group": ""
   },
+  "Interval": {
+    "breadcrumb": "Audio / Minimap Reminder",
+    "tab": "Audio",
+    "section": "Minimap Reminder",
+    "group": ""
+  },
   "Invalid condition IDs": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -4086,9 +4158,9 @@
     "group": ""
   },
   "Investigate": {
-    "breadcrumb": "Dev / In-Game Benchmarks",
-    "tab": "Dev",
-    "section": "In-Game Benchmarks",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Investigation finished. Check console or clipboard.": {
@@ -4200,8 +4272,8 @@
     "group": ""
   },
   "Keyboard Layout": {
-    "breadcrumb": "Overlay",
-    "tab": "Overlay",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -4212,8 +4284,8 @@
     "group": ""
   },
   "Keyboard Theme": {
-    "breadcrumb": "Overlay",
-    "tab": "Overlay",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -4224,15 +4296,15 @@
     "group": ""
   },
   "Killsound": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Klutz's Bar": {
-    "breadcrumb": "Healthbar / Player",
+    "breadcrumb": "Healthbar",
     "tab": "Healthbar",
-    "section": "Player",
+    "section": "",
     "group": ""
   },
   "Korean": {
@@ -4242,9 +4314,9 @@
     "group": ""
   },
   "Lane Guardian Weak": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Lane with Party": {
@@ -4313,6 +4385,12 @@
     "section": "",
     "group": ""
   },
+  "Layout": {
+    "breadcrumb": "Overlay",
+    "tab": "Overlay",
+    "section": "",
+    "group": ""
+  },
   "Left": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -4320,15 +4398,15 @@
     "group": ""
   },
   "Legacy": {
-    "breadcrumb": "Crosshair / Ammo",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Ammo",
+    "section": "",
     "group": ""
   },
   "Legacy Alt": {
-    "breadcrumb": "Crosshair / Ammo",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Ammo",
+    "section": "",
     "group": ""
   },
   "Legacy Durations": {
@@ -4403,6 +4481,12 @@
     "section": "",
     "group": ""
   },
+  "Location Text": {
+    "breadcrumb": "Minimap / Minimap",
+    "tab": "Minimap",
+    "section": "Minimap",
+    "group": ""
+  },
   "Lock dragging": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -4431,6 +4515,12 @@
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
+    "group": ""
+  },
+  "Lower HUD Rate": {
+    "breadcrumb": "Config / Game & Interface",
+    "tab": "Config",
+    "section": "Game & Interface",
     "group": ""
   },
   "MMR": {
@@ -4488,15 +4578,15 @@
     "group": ""
   },
   "Manifest Report": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Manifest Tests": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Manual": {
@@ -4512,8 +4602,8 @@
     "group": ""
   },
   "Map Tint": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
+    "breadcrumb": "Minimap",
+    "tab": "Minimap",
     "section": "",
     "group": ""
   },
@@ -4548,9 +4638,9 @@
     "group": ""
   },
   "Max Font": {
-    "breadcrumb": "Crosshair / Ammo",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Ammo",
+    "section": "",
     "group": ""
   },
   "Max Health: --": {
@@ -4566,9 +4656,9 @@
     "group": ""
   },
   "Max Notifications": {
-    "breadcrumb": "Shop / Quick Buy in Shop",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Quick Buy in Shop",
+    "section": "",
     "group": ""
   },
   "Max Size": {
@@ -4620,21 +4710,21 @@
     "group": ""
   },
   "Measure Scheduler polls and FindChildTraverse calls for 10 seconds with current settings. Native panel visits and FPS are unavailable.": {
-    "breadcrumb": "Dev / In-Game Benchmarks",
-    "tab": "Dev",
-    "section": "In-Game Benchmarks",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Medium": {
-    "breadcrumb": "Arcade / Game Settings",
-    "tab": "Arcade",
-    "section": "Game Settings",
+    "breadcrumb": "Config / Game & Interface",
+    "tab": "Config",
+    "section": "Game & Interface",
     "group": ""
   },
   "Medium Camps": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Menu Layout": {
@@ -4668,9 +4758,9 @@
     "group": ""
   },
   "Mid Boss Timer": {
-    "breadcrumb": "Minimap / Minimap",
+    "breadcrumb": "Minimap / Overlays",
     "tab": "Minimap",
-    "section": "Minimap",
+    "section": "Overlays",
     "group": ""
   },
   "Midtown-only crate markers on the minimap.": {
@@ -4680,9 +4770,9 @@
     "group": ""
   },
   "Minecraft": {
-    "breadcrumb": "Healthbar / Player",
+    "breadcrumb": "Healthbar",
     "tab": "Healthbar",
-    "section": "Player",
+    "section": "",
     "group": ""
   },
   "Mines:": {
@@ -4752,15 +4842,21 @@
     "group": ""
   },
   "Minimap Hero Health": {
-    "breadcrumb": "Minimap / Addons",
-    "tab": "Minimap",
-    "section": "Addons",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Minimap Location Text": {
     "breadcrumb": "Customize",
     "tab": "Customize",
     "section": "",
+    "group": ""
+  },
+  "Minimap Rate": {
+    "breadcrumb": "Config / Game & Interface",
+    "tab": "Config",
+    "section": "Game & Interface",
     "group": ""
   },
   "Minimap Reminder": {
@@ -4818,9 +4914,9 @@
     "group": ""
   },
   "Modify damage numbers for a cleaner style and animation to be more out of the way": {
-    "breadcrumb": "Crosshair / Damage Numbers",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Damage Numbers",
+    "section": "",
     "group": ""
   },
   "More actions": {
@@ -4860,27 +4956,27 @@
     "group": ""
   },
   "Move notifications around Rejuvenator and Scoreboard UI.": {
-    "breadcrumb": "Shop / Quick Buy in Shop",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Quick Buy in Shop",
+    "section": "",
     "group": ""
   },
   "Moves each active item you buy to the slot you choose for it below, in every match.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Moves the Bridge Buff timer onto the bridge with two smaller centered copies.": {
-    "breadcrumb": "Minimap / Addons / Bridge Buff Timer",
+    "breadcrumb": "Minimap / Overlays",
     "tab": "Minimap",
-    "section": "Addons",
+    "section": "Overlays",
     "group": ""
   },
   "Moves the Mid Boss timer onto the bridge area of the minimap.": {
-    "breadcrumb": "Minimap / Addons / Mid Boss Timer",
+    "breadcrumb": "Minimap / Overlays",
     "tab": "Minimap",
-    "section": "Addons",
+    "section": "Overlays",
     "group": ""
   },
   "Moves the element horizontally.": {
@@ -4896,21 +4992,27 @@
     "group": ""
   },
   "Mute": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
+    "group": ""
+  },
+  "Mute All Sounds": {
+    "breadcrumb": "Audio",
+    "tab": "Audio",
+    "section": "",
     "group": ""
   },
   "Mute every Deadlock For Dummies reminder sound. Turn off Mute on a reminder to hear just that one.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Audio",
+    "tab": "Audio",
+    "section": "",
     "group": ""
   },
   "Mute the sound for this reminder. Its caption still shows.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "My Builds": {
@@ -4944,9 +5046,9 @@
     "group": ""
   },
   "Neutral Camps": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
+    "breadcrumb": "Audio / Announcer",
+    "tab": "Audio",
+    "section": "Announcer",
     "group": ""
   },
   "Never": {
@@ -5130,15 +5232,15 @@
     "group": ""
   },
   "Note": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Notes": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Notes coverage": {
@@ -5160,9 +5262,9 @@
     "group": ""
   },
   "Notify your teammates in chat about how close you are to a quickbuy purchase.": {
-    "breadcrumb": "Shop / Quick Buy",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Quick Buy",
+    "section": "",
     "group": ""
   },
   "Nov": {
@@ -5220,27 +5322,27 @@
     "group": ""
   },
   "Off": {
-    "breadcrumb": "Console / Export Commands",
-    "tab": "Console",
-    "section": "Export Commands",
+    "breadcrumb": "Config / Game & Interface",
+    "tab": "Config",
+    "section": "Game & Interface",
     "group": ""
   },
   "Offensive Active": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
+    "breadcrumb": "Crosshair",
+    "tab": "Crosshair",
     "section": "",
     "group": ""
   },
   "Offensive Passive": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
+    "breadcrumb": "Crosshair",
+    "tab": "Crosshair",
     "section": "",
     "group": ""
   },
   "On": {
-    "breadcrumb": "Console / Export Commands",
+    "breadcrumb": "Console / General",
     "tab": "Console",
-    "section": "Export Commands",
+    "section": "General",
     "group": ""
   },
   "On Ability Upgrade": {
@@ -5250,15 +5352,15 @@
     "group": ""
   },
   "On Bridge": {
-    "breadcrumb": "Minimap / Addons / Bridge Buff Timer",
+    "breadcrumb": "Minimap / Overlays",
     "tab": "Minimap",
-    "section": "Addons",
+    "section": "Overlays",
     "group": ""
   },
   "On Death": {
-    "breadcrumb": "Arcade / Game Settings",
-    "tab": "Arcade",
-    "section": "Game Settings",
+    "breadcrumb": "Overlay",
+    "tab": "Overlay",
+    "section": "",
     "group": ""
   },
   "On Death Games": {
@@ -5268,9 +5370,9 @@
     "group": ""
   },
   "On Mid Boss": {
-    "breadcrumb": "Minimap / Addons / Mid Boss Timer",
+    "breadcrumb": "Minimap / Overlays",
     "tab": "Minimap",
-    "section": "Addons",
+    "section": "Overlays",
     "group": ""
   },
   "On change": {
@@ -5289,6 +5391,12 @@
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
+    "group": ""
+  },
+  "One-time announcements when Tier 1 (2m), Tier 2 (5m) and Tier 3 (8m) neutral camps spawn.": {
+    "breadcrumb": "Audio / Announcer",
+    "tab": "Audio",
+    "section": "Announcer",
     "group": ""
   },
   "Only download the filter file of the filter you want, nothing else.": {
@@ -5310,9 +5418,9 @@
     "group": ""
   },
   "Opacity": {
-    "breadcrumb": "Crosshair / Damage Numbers",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Damage Numbers",
+    "section": "",
     "group": ""
   },
   "Opacity of the background of Minimalist Minimap.": {
@@ -5328,21 +5436,21 @@
     "group": ""
   },
   "Opacity of the underground tunnel overlay while Alt Zoom is active.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Opacity of the underground tunnel overlay while Tab Zoom is active.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Opacity of the underground tunnel overlay.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Open": {
@@ -5376,9 +5484,9 @@
     "group": ""
   },
   "Open in a match or sandbox. Compare HUD changes and test gameplay. Stop restores settings without saving the test values.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Open in a match or sandbox. Step through 12 HUD changes. Stop restores settings without saving the test values.": {
@@ -5417,6 +5525,18 @@
     "section": "",
     "group": ""
   },
+  "Optimization": {
+    "breadcrumb": "Config / Game & Interface",
+    "tab": "Config",
+    "section": "Game & Interface",
+    "group": ""
+  },
+  "Optimize": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Optimize Filters": {
     "breadcrumb": "Crosshair / Item Cooldowns",
     "tab": "Crosshair",
@@ -5430,9 +5550,9 @@
     "group": ""
   },
   "Optional: condition IDs from the report to repeat. Leave blank for the complete plan. No repack is needed for repeats.": {
-    "breadcrumb": "Dev / In-Game Benchmarks",
-    "tab": "Dev",
-    "section": "In-Game Benchmarks",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Orange": {
@@ -5465,6 +5585,12 @@
     "section": "Performance",
     "group": ""
   },
+  "Overlays": {
+    "breadcrumb": "Minimap",
+    "tab": "Minimap",
+    "section": "",
+    "group": ""
+  },
   "Paste and apply an exported settings string": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -5472,9 +5598,9 @@
     "group": ""
   },
   "Per-Hero Popups": {
-    "breadcrumb": "Shop / Quick Buy in Shop",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Quick Buy in Shop",
+    "section": "",
     "group": ""
   },
   "Perf Debug": {
@@ -5550,33 +5676,39 @@
     "group": ""
   },
   "Play": {
-    "breadcrumb": "Arcade / Games",
-    "tab": "Arcade",
-    "section": "Games",
+    "breadcrumb": "Overlay",
+    "tab": "Overlay",
+    "section": "",
     "group": ""
   },
   "Play Sound": {
+    "breadcrumb": "Audio",
+    "tab": "Audio",
+    "section": "",
+    "group": ""
+  },
+  "Play When On Death Enabled": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Play a recurring announcement before Bridge Buffs spawn every 5 minutes.": {
     "breadcrumb": "Audio / Announcer",
     "tab": "Audio",
     "section": "Announcer",
     "group": ""
   },
-  "Play When On Death Enabled": {
-    "breadcrumb": "Arcade / Games",
-    "tab": "Arcade",
-    "section": "Games",
-    "group": ""
-  },
   "Play a sound each time you land a hit.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Play a sound when you kill an enemy hero.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Play an audio reminder to remember to look at the minimap.": {
@@ -5592,15 +5724,15 @@
     "group": ""
   },
   "Play current announcer voice.": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Player": {
-    "breadcrumb": "Healthbar / Player",
+    "breadcrumb": "Healthbar",
     "tab": "Healthbar",
-    "section": "Player",
+    "section": "",
     "group": ""
   },
   "Player Icon Size": {
@@ -5658,9 +5790,9 @@
     "group": ""
   },
   "Preset Cycle": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Preset apply failed.": {
@@ -5880,9 +6012,9 @@
     "group": ""
   },
   "Quake 3": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Quick Buy": {
@@ -5934,9 +6066,9 @@
     "group": ""
   },
   "Randomly opens an enabled arcade game while dead.": {
-    "breadcrumb": "Arcade / Game Settings",
-    "tab": "Arcade",
-    "section": "Game Settings",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Range": {
@@ -5958,9 +6090,9 @@
     "group": ""
   },
   "Read registered manifest checks in the current HUD. Reports skips and failures; does not verify rendering or gameplay.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Ready": {
@@ -5982,8 +6114,8 @@
     "group": ""
   },
   "Realtime Drain Countdown": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
+    "breadcrumb": "HUD",
+    "tab": "HUD",
     "section": "",
     "group": ""
   },
@@ -6012,15 +6144,15 @@
     "group": ""
   },
   "Record HUD states": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Record HUD states and managed callback activity for 60 seconds. Reproduce the stutter or return to hideout. Settings are unchanged.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Record for 60 seconds while playing: open and close the scoreboard, die and respawn. Settings are unchanged.": {
@@ -6059,10 +6191,28 @@
     "section": "Minimap",
     "group": ""
   },
+  "Refresh rate for souls, items, abilities and feed.": {
+    "breadcrumb": "Config / Game & Interface",
+    "tab": "Config",
+    "section": "Game & Interface",
+    "group": ""
+  },
+  "Refresh rate for the minimap block (60 Hz recommended).": {
+    "breadcrumb": "Config / Game & Interface",
+    "tab": "Config",
+    "section": "Game & Interface",
+    "group": ""
+  },
+  "Refresh rate for the top bar in combat.": {
+    "breadcrumb": "Config / Game & Interface",
+    "tab": "Config",
+    "section": "Game & Interface",
+    "group": ""
+  },
   "Rejuvenator": {
-    "breadcrumb": "Shop / Quick Buy in Shop",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Quick Buy in Shop",
+    "section": "",
     "group": ""
   },
   "Rejuvenator HUD": {
@@ -6090,15 +6240,15 @@
     "group": ""
   },
   "Reloading": {
-    "breadcrumb": "Crosshair / Reloading",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Reloading",
+    "section": "",
     "group": ""
   },
   "Rem Tunnels": {
-    "breadcrumb": "Minimap / Map References",
+    "breadcrumb": "Minimap",
     "tab": "Minimap",
-    "section": "Map References",
+    "section": "",
     "group": ""
   },
   "Rem Tunnels Opacity": {
@@ -6108,57 +6258,57 @@
     "group": ""
   },
   "Remember Active Item Slots": {
-    "breadcrumb": "Shop / Shop Stats",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Shop Stats",
+    "section": "",
     "group": ""
   },
   "Remind when big camps and Sinner's Sacrifice are spawning.": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Remind when bridge buffs and melee troopers are spawning.": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Remind when bridge buffs are spawning.": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Remind when bridge buffs spawn and gold statue buffs are maxed.": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Remind when bridge buffs spawn and troopers improve again.": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Remind when bridge buffs spawn and troopers speed up.": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Remind when lane guardian resistance is reduced.": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Remind when medium camps are spawning.": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Remind when midboss, urn, bridge buffs, and gold statue upgrades are spawning.": {
@@ -6168,26 +6318,32 @@
     "group": ""
   },
   "Remind when small camps, boxes, and statues are spawning.": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Remind when urn, bridge buffs, and gold statue upgrades are spawning.": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Remind when walker resistance is reduced.": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Reminder Captions": {
     "breadcrumb": "Settings",
     "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Reminders": {
+    "breadcrumb": "Audio",
+    "tab": "Audio",
     "section": "",
     "group": ""
   },
@@ -6209,6 +6365,18 @@
     "section": "",
     "group": ""
   },
+  "Repaints fixed HUD blocks at 15, 30 or 60 Hz instead of every frame to reduce Panorama CPU load.": {
+    "breadcrumb": "Config / Game & Interface",
+    "tab": "Config",
+    "section": "Game & Interface",
+    "group": ""
+  },
+  "Repaints fixed HUD blocks at 30 or 60 Hz instead of every frame to reduce Panorama CPU load.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Replace": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -6216,9 +6384,9 @@
     "group": ""
   },
   "Replace on Conflict": {
-    "breadcrumb": "Shop / Shop Stats",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Shop Stats",
+    "section": "",
     "group": ""
   },
   "Replace preset \"{name}\"?": {
@@ -6228,9 +6396,9 @@
     "group": ""
   },
   "Replaces quickbuy with the Enhanced Quickbuy standalone layout and queue summaries.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Shop",
+    "tab": "Shop",
+    "section": "",
     "group": ""
   },
   "Report a bug": {
@@ -6240,9 +6408,9 @@
     "group": ""
   },
   "Reposition": {
-    "breadcrumb": "Shop / Quick Buy in Shop",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Quick Buy in Shop",
+    "section": "",
     "group": ""
   },
   "Request a community preset": {
@@ -6324,9 +6492,9 @@
     "group": ""
   },
   "Resizes the minimap using width and height instead of scaling the whole HUD. Applies to Base, Alt and Tab views.": {
-    "breadcrumb": "Minimap / Base",
+    "breadcrumb": "Minimap",
     "tab": "Minimap",
-    "section": "Base",
+    "section": "",
     "group": ""
   },
   "Restart your game to re-enable these features.": {
@@ -6348,9 +6516,9 @@
     "group": ""
   },
   "Restores excluded features and temporary settings. A partial report is copied when the scan finishes.": {
-    "breadcrumb": "Dev / In-Game Benchmarks",
-    "tab": "Dev",
-    "section": "In-Game Benchmarks",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Restores the legacy removed duration bars for abilities.": {
@@ -6384,9 +6552,9 @@
     "group": ""
   },
   "Retro": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Retry save": {
@@ -6456,9 +6624,9 @@
     "group": ""
   },
   "Ring": {
-    "breadcrumb": "Minimap / Addons",
+    "breadcrumb": "Minimap",
     "tab": "Minimap",
-    "section": "Addons",
+    "section": "",
     "group": ""
   },
   "Rose": {
@@ -6468,27 +6636,27 @@
     "group": ""
   },
   "Rotate": {
-    "breadcrumb": "Crosshair / Stamina",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Stamina",
+    "section": "",
     "group": ""
   },
   "Rotate Magazine": {
-    "breadcrumb": "Crosshair / Ammo",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Ammo",
+    "section": "",
     "group": ""
   },
   "Rotate the ammo magazine visualiser.": {
-    "breadcrumb": "Crosshair / Ammo",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Ammo",
+    "section": "",
     "group": ""
   },
   "Rotate the stamina charge indicator.": {
-    "breadcrumb": "Crosshair / Stamina",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Stamina",
+    "section": "",
     "group": ""
   },
   "Rotates the static minimap 180 degrees.": {
@@ -6498,9 +6666,9 @@
     "group": ""
   },
   "Rotation": {
-    "breadcrumb": "Minimap / Minimap Location Text",
+    "breadcrumb": "Minimap",
     "tab": "Minimap",
-    "section": "Minimap Location Text",
+    "section": "",
     "group": ""
   },
   "Routes From Minute": {
@@ -6528,27 +6696,27 @@
     "group": ""
   },
   "Run Current (10s)": {
-    "breadcrumb": "Dev / In-Game Benchmarks",
-    "tab": "Dev",
-    "section": "In-Game Benchmarks",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Run Engine Audit": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Run Feature Test": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Run Manifest Tests": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Run Storage Test": {
@@ -6558,9 +6726,9 @@
     "group": ""
   },
   "Run Stress Test (10s)": {
-    "breadcrumb": "Dev / In-Game Benchmarks",
-    "tab": "Dev",
-    "section": "In-Game Benchmarks",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Run by": {
@@ -6588,33 +6756,33 @@
     "group": ""
   },
   "Run manifest checks and copy their observations, skips and errors. Rendering and gameplay remain unverified.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Rune + Fast Troopers": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Rune + Gold Buffs": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Rune + Melee Troopers": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Rune + Troopers 20s HP": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Running": {
@@ -6792,9 +6960,9 @@
     "group": ""
   },
   "Scale the Damage Fountain effect. 100% keeps its original size.": {
-    "breadcrumb": "Crosshair / Damage Numbers",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Damage Numbers",
+    "section": "",
     "group": ""
   },
   "Scales the element.": {
@@ -6822,9 +6990,9 @@
     "group": ""
   },
   "Scoreboard": {
-    "breadcrumb": "Shop / Quick Buy in Shop",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Quick Buy in Shop",
+    "section": "",
     "group": ""
   },
   "Scoreboard Open": {
@@ -6852,9 +7020,9 @@
     "group": ""
   },
   "Seconds each notification stays visible.": {
-    "breadcrumb": "Shop / Quick Buy in Shop",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Quick Buy in Shop",
+    "section": "",
     "group": ""
   },
   "Section already at defaults.": {
@@ -6870,9 +7038,9 @@
     "group": ""
   },
   "See the recent purchases made in the game.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "See your view angle and speed.": {
@@ -6918,15 +7086,15 @@
     "group": ""
   },
   "Set how loud the hitsound is.": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Set how loud the killsound is.": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Settings": {
@@ -7002,9 +7170,9 @@
     "group": ""
   },
   "Shop Display": {
-    "breadcrumb": "Shop / Shop Display",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Shop Display",
+    "section": "",
     "group": ""
   },
   "Shop Stats": {
@@ -7038,9 +7206,9 @@
     "group": ""
   },
   "Show Crates": {
-    "breadcrumb": "Minimap / Map References",
-    "tab": "Minimap",
-    "section": "Map References",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Show Debuffs": {
@@ -7152,9 +7320,9 @@
     "group": ""
   },
   "Show a short caption when Deadlock For Dummies reminders play.": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Show a visual indicator in the top bar of the current Guardians, Walkers, and Base.": {
@@ -7170,15 +7338,15 @@
     "group": ""
   },
   "Show an overlay of the underground tunnels.": {
-    "breadcrumb": "Minimap / Map References",
+    "breadcrumb": "Minimap",
     "tab": "Minimap",
-    "section": "Map References",
+    "section": "",
     "group": ""
   },
   "Show current / max HP numbers over the Minecraft hearts.": {
-    "breadcrumb": "Healthbar / Player",
+    "breadcrumb": "Healthbar",
     "tab": "Healthbar",
-    "section": "Player",
+    "section": "",
     "group": ""
   },
   "Show each team's average rank on the scoreboard (requires Show Player Ranks).": {
@@ -7224,9 +7392,9 @@
     "group": ""
   },
   "Show purchase notifications under each hero's portrait instead of in the center.": {
-    "breadcrumb": "Shop / Quick Buy in Shop",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Quick Buy in Shop",
+    "section": "",
     "group": ""
   },
   "Show rank badges on the top bar and escape menu player list.": {
@@ -7236,8 +7404,8 @@
     "group": ""
   },
   "Show rank badges on top bar player panels (requires Show Player Ranks).": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
+    "breadcrumb": "HUD",
+    "tab": "HUD",
     "section": "",
     "group": ""
   },
@@ -7272,9 +7440,15 @@
     "group": ""
   },
   "Show the in-game chat panel.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
+    "group": ""
+  },
+  "Show the map location label on the minimap.": {
+    "breadcrumb": "Minimap / Minimap",
+    "tab": "Minimap",
+    "section": "Minimap",
     "group": ""
   },
   "Show the performance overlay HUD in-game.": {
@@ -7290,15 +7464,15 @@
     "group": ""
   },
   "Show the underground tunnel overlay while Alt Zoom is active.": {
-    "breadcrumb": "Minimap / Map References",
+    "breadcrumb": "Minimap",
     "tab": "Minimap",
-    "section": "Map References",
+    "section": "",
     "group": ""
   },
   "Show the underground tunnel overlay while Tab Zoom is active.": {
-    "breadcrumb": "Minimap / Map References",
+    "breadcrumb": "Minimap",
     "tab": "Minimap",
-    "section": "Map References",
+    "section": "",
     "group": ""
   },
   "Showing:": {
@@ -7314,9 +7488,9 @@
     "group": ""
   },
   "Shows Midtown crate markers in the minimap.": {
-    "breadcrumb": "Minimap / Map References",
+    "breadcrumb": "Minimap",
     "tab": "Minimap",
-    "section": "Map References",
+    "section": "",
     "group": ""
   },
   "Shows a countdown timer in the top bar for the next urn spawn or relocation.": {
@@ -7326,15 +7500,15 @@
     "group": ""
   },
   "Shows a visual indicator in the minimap of when Bridge Buffs will spawn.": {
-    "breadcrumb": "Minimap / Minimap",
+    "breadcrumb": "Minimap / Overlays",
     "tab": "Minimap",
-    "section": "Minimap",
+    "section": "Overlays",
     "group": ""
   },
   "Shows a visual indicator in the minimap of when Mid Boss will spawn.": {
-    "breadcrumb": "Minimap / Minimap",
+    "breadcrumb": "Minimap / Overlays",
     "tab": "Minimap",
-    "section": "Minimap",
+    "section": "Overlays",
     "group": ""
   },
   "Shows a visual indicator in the top bar of the percentage difference of souls between teams.": {
@@ -7374,15 +7548,15 @@
     "group": ""
   },
   "Shows each hero's health on their minimap icon.": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
+    "breadcrumb": "Minimap / Overlays",
+    "tab": "Minimap",
+    "section": "Overlays",
     "group": ""
   },
   "Shows item buy notifications from recent purchases.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Shows item cooldowns near crosshair for easier readability.": {
@@ -7410,9 +7584,9 @@
     "group": ""
   },
   "Shows relative elevation difference between you and players.": {
-    "breadcrumb": "Minimap / Addons",
+    "breadcrumb": "Minimap / Overlays",
     "tab": "Minimap",
-    "section": "Addons",
+    "section": "Overlays",
     "group": ""
   },
   "Shows the angle degrees and ticks.": {
@@ -7428,9 +7602,9 @@
     "group": ""
   },
   "Shows your build information always for content creators": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Shows your character in the shop menu.": {
@@ -7554,9 +7728,9 @@
     "group": ""
   },
   "Small Camps + Boxes": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Small Numbers": {
@@ -7614,9 +7788,9 @@
     "group": ""
   },
   "Sound": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "South America": {
@@ -7668,9 +7842,9 @@
     "group": ""
   },
   "Spirit": {
-    "breadcrumb": "Shop / Spirit",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Spirit",
+    "section": "",
     "group": ""
   },
   "Spirit Lifesteal": {
@@ -7722,27 +7896,27 @@
     "group": ""
   },
   "Start": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Start external PresentMon capture first for game FPS. Without it, this scan measures UI cadence only. Close Esc within 5s; stay still for up to 7 minutes. Settings are restored without saving.": {
-    "breadcrumb": "Dev / In-Game Benchmarks",
-    "tab": "Dev",
-    "section": "In-Game Benchmarks",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Start external native capture first. The prefilled IDs run a two-minute preflight: ordinary versus expanded settings, benchmark overhead and noise. Check the native report before a long scan. Clear the IDs for all setting groups, up to 55 minutes. Close Esc within 5s and keep scene and focus unchanged. Settings are restored without saving.": {
-    "breadcrumb": "Dev / In-Game Benchmarks",
-    "tab": "Dev",
-    "section": "In-Game Benchmarks",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Start the external native capture first. Tests owners, polling, sweeps, every reference layer, presentation and composition in repeated blocks. Close Esc within 5s; keep the scene and game focus unchanged for about 23 minutes. Expanded settings and all interventions are restored.": {
-    "breadcrumb": "Dev / In-Game Benchmarks",
-    "tab": "Dev",
-    "section": "In-Game Benchmarks",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Starting...": {
@@ -7758,15 +7932,15 @@
     "group": ""
   },
   "Static Midtown locations; markers do not track remaining loot.": {
-    "breadcrumb": "Minimap / Map References",
+    "breadcrumb": "Minimap",
     "tab": "Minimap",
-    "section": "Map References",
+    "section": "",
     "group": ""
   },
   "Statistics": {
-    "breadcrumb": "Console / Export Commands",
+    "breadcrumb": "Console / Statistics",
     "tab": "Console",
-    "section": "Export Commands",
+    "section": "Statistics",
     "group": ""
   },
   "Statlocker": {
@@ -7788,9 +7962,9 @@
     "group": ""
   },
   "Statues": {
-    "breadcrumb": "Minimap / Map References",
+    "breadcrumb": "Minimap",
     "tab": "Minimap",
-    "section": "Map References",
+    "section": "",
     "group": ""
   },
   "Still looking for your sync key, try again in a moment": {
@@ -7800,15 +7974,15 @@
     "group": ""
   },
   "Stop": {
-    "breadcrumb": "Dev / In-Game Benchmarks",
-    "tab": "Dev",
-    "section": "In-Game Benchmarks",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Stop FPS investigation": {
-    "breadcrumb": "Dev / In-Game Benchmarks",
-    "tab": "Dev",
-    "section": "In-Game Benchmarks",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Stop requested": {
@@ -7854,21 +8028,21 @@
     "group": ""
   },
   "Style": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
+    "breadcrumb": "Minimap / Overlays",
+    "tab": "Minimap",
+    "section": "Overlays",
     "group": ""
   },
   "Stylized Alt": {
-    "breadcrumb": "Crosshair / Ammo",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Ammo",
+    "section": "",
     "group": ""
   },
   "Stylized Ammo": {
-    "breadcrumb": "Crosshair / Ammo",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Ammo",
+    "section": "",
     "group": ""
   },
   "Support": {
@@ -8118,15 +8292,15 @@
     "group": ""
   },
   "Temporarily cycle presets and observe HUD errors. Stop or completion restores settings; does not verify rendering or gameplay.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Temporarily enables additional toggles for 10s, measures Scheduler poll callbacks, then restores config. Does not exercise every feature or measure FPS.": {
-    "breadcrumb": "Dev / In-Game Benchmarks",
-    "tab": "Dev",
-    "section": "In-Game Benchmarks",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Test": {
@@ -8160,9 +8334,9 @@
     "group": ""
   },
   "Testing & Diagnostics": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
-    "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Testing Tools": {
@@ -8181,6 +8355,12 @@
     "breadcrumb": "Overlay / Unsecured Plus",
     "tab": "Overlay",
     "section": "Unsecured Plus",
+    "group": ""
+  },
+  "Text Color": {
+    "breadcrumb": "Crosshair",
+    "tab": "Crosshair",
+    "section": "",
     "group": ""
   },
   "The ability the build maxes first": {
@@ -8352,9 +8532,9 @@
     "group": ""
   },
   "The popups that appear when getting a kill or CCing an enemy or healing an ally": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "The preset changed while saving. Save again.": {
@@ -8436,9 +8616,9 @@
     "group": ""
   },
   "The world blur behind player names in the top bar.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Theme": {
@@ -8508,9 +8688,9 @@
     "group": ""
   },
   "This is a lightweight version with significant FPS improvements but requires a seperate file for filters.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "This is a mod designed to give you complete freedom over your game.": {
@@ -8556,21 +8736,21 @@
     "group": ""
   },
   "Tier 1": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Tier 2": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Tier 3": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Time before the announcement happens in seconds.": {
@@ -8586,9 +8766,9 @@
     "group": ""
   },
   "Timed audio reminders from Deadlock For Dummies.": {
-    "breadcrumb": "Dev / Testing & Diagnostics",
+    "breadcrumb": "Dev / Diagnostics",
     "tab": "Dev",
-    "section": "Testing & Diagnostics",
+    "section": "Diagnostics",
     "group": ""
   },
   "Timeout (8s)": {
@@ -8616,9 +8796,9 @@
     "group": ""
   },
   "Tints the native minimap canvas, including lane colors.": {
-    "breadcrumb": "Minimap / Base",
+    "breadcrumb": "Minimap",
     "tab": "Minimap",
-    "section": "Base",
+    "section": "",
     "group": ""
   },
   "To delete all the data Better Build Browser has shared with the site, set [[Sync ]][[tab:my]] to [[Off]] or head to [[builds.blackmore.academy/account]] and press [[Delete my data]].": {
@@ -8675,6 +8855,12 @@
     "section": "",
     "group": ""
   },
+  "Top Bar Rate": {
+    "breadcrumb": "Config / Game & Interface",
+    "tab": "Config",
+    "section": "Game & Interface",
+    "group": ""
+  },
   "Top {n}": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -8718,9 +8904,9 @@
     "group": ""
   },
   "Tough Crates": {
-    "breadcrumb": "Minimap / Map References",
+    "breadcrumb": "Minimap",
     "tab": "Minimap",
-    "section": "Map References",
+    "section": "",
     "group": ""
   },
   "Tracked cooldowns near crosshair": {
@@ -8964,9 +9150,9 @@
     "group": ""
   },
   "Urn + Gold Rune": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Urn Difference": {
@@ -8988,15 +9174,15 @@
     "group": ""
   },
   "Use a different font for the current ammo number.": {
-    "breadcrumb": "Crosshair / Ammo",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Ammo",
+    "section": "",
     "group": ""
   },
   "Use a different font for the max ammo number.": {
-    "breadcrumb": "Crosshair / Ammo",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Ammo",
+    "section": "",
     "group": ""
   },
   "Use a number from {min} to {max}.": {
@@ -9144,15 +9330,15 @@
     "group": ""
   },
   "Visual Color": {
-    "breadcrumb": "Crosshair / Ammo",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Ammo",
+    "section": "",
     "group": ""
   },
   "Visual Style": {
-    "breadcrumb": "Crosshair / Ammo",
+    "breadcrumb": "Crosshair",
     "tab": "Crosshair",
-    "section": "Ammo",
+    "section": "",
     "group": ""
   },
   "Visual indicator of your current ammo.": {
@@ -9162,9 +9348,9 @@
     "group": ""
   },
   "Vitality": {
-    "breadcrumb": "Shop / Vitality",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Vitality",
+    "section": "",
     "group": ""
   },
   "Voice": {
@@ -9179,6 +9365,12 @@
     "section": "",
     "group": ""
   },
+  "Voice Lines": {
+    "breadcrumb": "Audio / Announcer",
+    "tab": "Audio",
+    "section": "Announcer",
+    "group": ""
+  },
   "Void": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -9186,15 +9378,15 @@
     "group": ""
   },
   "Volume": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Volume for Deadlock For Dummies reminder audio.": {
-    "breadcrumb": "Audio / Announcer",
+    "breadcrumb": "Audio",
     "tab": "Audio",
-    "section": "Announcer",
+    "section": "",
     "group": ""
   },
   "Waiting for HUD preview": {
@@ -9222,15 +9414,21 @@
     "group": ""
   },
   "Walker Weak": {
+    "breadcrumb": "Audio",
+    "tab": "Audio",
+    "section": "",
+    "group": ""
+  },
+  "Warn Before": {
     "breadcrumb": "Audio / Announcer",
     "tab": "Audio",
     "section": "Announcer",
     "group": ""
   },
   "Weapon": {
-    "breadcrumb": "Shop / Weapon",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Weapon",
+    "section": "",
     "group": ""
   },
   "Weapon Damage": {
@@ -9264,9 +9462,9 @@
     "group": ""
   },
   "Whack a Rem": {
-    "breadcrumb": "Arcade / Games",
-    "tab": "Arcade",
-    "section": "Games",
+    "breadcrumb": "Overlay",
+    "tab": "Overlay",
+    "section": "",
     "group": ""
   },
   "Whack-a-Rem": {
@@ -9342,9 +9540,9 @@
     "group": ""
   },
   "When two items are set to the same slot, the newest purchase takes it. Off: the item already there keeps it.": {
-    "breadcrumb": "Shop / Shop Stats",
+    "breadcrumb": "Shop",
     "tab": "Shop",
-    "section": "Shop Stats",
+    "section": "",
     "group": ""
   },
   "Whether to use the recent match count or the all\ntime match count for these [[slot:arrow]] [[pill:example]]": {
@@ -9402,9 +9600,9 @@
     "group": ""
   },
   "Wraithjack": {
-    "breadcrumb": "Arcade / Games",
-    "tab": "Arcade",
-    "section": "Games",
+    "breadcrumb": "Overlay",
+    "tab": "Overlay",
+    "section": "",
     "group": ""
   },
   "Writing settings string to build...": {
@@ -9474,9 +9672,9 @@
     "group": ""
   },
   "Zerggy Mania": {
-    "breadcrumb": "Arcade / Games",
-    "tab": "Arcade",
-    "section": "Games",
+    "breadcrumb": "Overlay",
+    "tab": "Overlay",
+    "section": "",
     "group": ""
   },
   "Zip Boost": {
