@@ -1,5 +1,23 @@
 {
+  "1": {
+    "breadcrumb": "Audio / Announcer",
+    "tab": "Audio",
+    "section": "Announcer",
+    "group": ""
+  },
   " (incomplete)": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "#{place}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "#{place} by MMR": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -12,6 +30,24 @@
     "group": ""
   },
   "+": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "+{n}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  ",": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  ".": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -71,7 +107,43 @@
     "section": "Player",
     "group": ""
   },
+  "<blank name>": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "<font color=\"#66cc99\">Free</font> updates for new features, <font color=\"#66cc99\">$5</font> for arbitrary changes": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "<unknown author>": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "<unknown build name>": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "<unknown player>": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "???": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "A [[faded row]] is a player who usually runs a different build, but is relevant enough to be shown anyway": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -95,6 +167,12 @@
     "section": "",
     "group": ""
   },
+  "ALL": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "APPLIED": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -102,6 +180,12 @@
     "group": ""
   },
   "APPLY": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "ASIA": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -161,6 +245,12 @@
     "section": "Abilities",
     "group": ""
   },
+  "About": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "About this element": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -215,19 +305,7 @@
     "section": "",
     "group": ""
   },
-  "Added to favourites.": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
-  "Additional hero changes: {count}": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
-  "Additional items changed: {count}": {
+  "Added to Favorites": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -239,7 +317,7 @@
     "section": "Addons",
     "group": ""
   },
-  "Adds a High Elo tab and author badges to the build browser using a third-party live feed.": {
+  "Adds a High MMR tab, author cards and shop build updates using a third-party live feed.": {
     "breadcrumb": "Dev / Testing & Diagnostics",
     "tab": "Dev",
     "section": "Testing & Diagnostics",
@@ -383,7 +461,7 @@
     "section": "",
     "group": ""
   },
-  "All regions": {
+  "All time": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -425,15 +503,15 @@
     "section": "",
     "group": ""
   },
-  "Also tried": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
   "Alt Zoom": {
     "breadcrumb": "Minimap",
     "tab": "Minimap",
+    "section": "",
+    "group": ""
+  },
+  "Alts": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -497,12 +575,6 @@
     "section": "",
     "group": ""
   },
-  "And {count} more": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
   "Angle and Speed": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -545,6 +617,12 @@
     "section": "",
     "group": ""
   },
+  "Apr": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Arcade": {
     "breadcrumb": "Arcade",
     "tab": "Arcade",
@@ -552,6 +630,18 @@
     "group": ""
   },
   "Arcade overlays use their own modal layout and appear after death. Screen dragging does not apply.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Asia": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Asking builds.blackmore.academy for a verification code": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -587,7 +677,43 @@
     "section": "",
     "group": ""
   },
+  "Aug": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Author card on hover": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Author matches your filters": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Author names": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Author rank badges": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Author:": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Auto": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -618,6 +744,12 @@
     "group": ""
   },
   "Available": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "BOT": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -719,13 +851,37 @@
     "section": "",
     "group": ""
   },
-  "Best": {
+  "Best:": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
-  "Best:": {
+  "Better Build Browser": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Better Build Browser appends a row to the bottom of the item shop containing build version information.\nWhen set to [[Manual]], you can manually check for build updates by pressing the [[button:check]] button in that row.\nWhen set to [[Auto]], Better Build Browser will automatically check for and apply build updates to your active build whenever you:\n- start Deadlock,\n- change heroes, or\n- change active build.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Better Build Browser hasn't scanned this build's contents yet": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Better Build Browser uses data from [[slot:blackmore]], [[slot:deadlockApi]], [[slot:edl]] and [[slot:liquipedia]]": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Better Build Browser v{version}": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -929,19 +1085,31 @@
     "section": "",
     "group": ""
   },
-  "Build data comes from builds.braydendwyer.com and deadlock-api.com.": {
+  "Build last updated {date}": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
-  "Builds written or played by trusted players": {
+  "Build no longer exists": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
-  "Builds written or played by {region} leaderboard players": {
+  "Build up to date": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Build updated": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Build updates": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -1025,6 +1193,60 @@
     "section": "",
     "group": ""
   },
+  "Can't be changed during a match": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Can't be changed outside of the Hideout": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Can't be changed right now due to a server-side issue, try again later": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Can't be changed while another sync task is running": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Can't be changed while in a party": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Can't be changed while in queue": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Can't be changed while sync is off": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Can't be turned on more than 3 times a day, try again tomorrow": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Can't connect to builds.blackmore.academy, try again later": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Cancel": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -1044,6 +1266,12 @@
     "group": ""
   },
   "Captions require the corresponding reminders. The caption renderer owns its layout.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Category overflow bug": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -1137,6 +1365,18 @@
     "breadcrumb": "Config / Meta Settings",
     "tab": "Config",
     "section": "Meta Settings",
+    "group": ""
+  },
+  "Checking connection…": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Checking heroes: {done} of {total}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Chinese": {
@@ -1277,6 +1517,12 @@
     "section": "Abilities",
     "group": ""
   },
+  "Cleaned up": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Cleaner Items": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -1284,6 +1530,18 @@
     "group": ""
   },
   "Cleaner Skills": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Cleaning up": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Cleaning up…": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -1607,6 +1865,12 @@
     "section": "",
     "group": ""
   },
+  "Contact me": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Content": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -1679,31 +1943,73 @@
     "section": "Abilities",
     "group": ""
   },
-  "Could not identify the hero from the game's default builds.": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
   "Could not load personal presets. Reopen this tab to retry.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
-  "Could not load that build. Try again in a moment.": {
+  "Couldn't add to Favorites": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
-  "Could not open the build feed.": {
+  "Couldn't check for updates": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
-  "Could not reach the favourite button.": {
+  "Couldn't clean up": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Couldn't confirm your account's identity, try again": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Couldn't connect to {host}. The build list is loading from an in-game mirror instead.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Couldn't create the verification build, try again": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Couldn't remove from Favorites": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Couldn't save your new sync key, try again": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Couldn't save your sync key, try again": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Couldn't set as active build": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Coverage": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -1746,6 +2052,12 @@
     "group": ""
   },
   "Created By:": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Creating a verification build": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -1949,6 +2261,18 @@
     "section": "",
     "group": ""
   },
+  "DLNS match count": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "DLNS, {days} days": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "DO NOT PRESS ANY KEYS UNTIL COMPLETE UNLESS PROMPTED": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -2003,6 +2327,12 @@
     "section": "",
     "group": ""
   },
+  "Deadlock Night Shift": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Deal damage in game; inspect size, opacity and offsets.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -2034,6 +2364,12 @@
     "group": ""
   },
   "Debuffs": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Dec": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -2106,6 +2442,24 @@
     "group": ""
   },
   "Delete preset \"{name}\"?": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Deleting leftover builds": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Deleting your old sync key": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Deleting your sync key": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -2213,6 +2567,24 @@
     "section": "",
     "group": ""
   },
+  "Don't fix": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Don't show": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Don't split": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Done: {milliseconds}ms callbacks (Check ~)": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -2291,7 +2663,43 @@
     "section": "Quick Buy in Shop",
     "group": ""
   },
+  "During this time, Better Build Browser will:\n1. check which builds are active and favorited on each hero\n2. update builds.blackmore.academy to match\n3. switch back to the hero you started on\nOnce the process starts, try not to touch your mouse or keyboard.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "During this time, Better Build Browser will:\n1. delete your sync key\n2. tell builds.blackmore.academy to delete your data\n3. make sure your active build hasn't changed\nOnce the process starts, try not to touch your mouse or keyboard.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "During this time, Better Build Browser will:\n1. replace your sync key with one set to [[Full contents]]\n2. make sure your active build hasn't changed\n3. start sharing the contents of your private builds with builds.blackmore.academy\nOnce the process starts, try not to touch your mouse or keyboard.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "During this time, Better Build Browser will:\n1. replace your sync key with one set to [[Names only]]\n2. make sure your active build hasn't changed\n3. stop sharing the contents of your private builds, and tell builds.blackmore.academy to delete its copies\nOnce the process starts, try not to touch your mouse or keyboard.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "During this time, Better Build Browser will:\n1. wait for the servers to become available\n2. create and publish a verification build to confirm your account's identity\n3. delete the verification build and save your sync key\n4. check which builds are active and favorited on each hero\nOnce the process starts, try not to touch your mouse or keyboard.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "ERROR: Invalid String": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "EU": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -2441,6 +2849,12 @@
     "section": "",
     "group": ""
   },
+  "Europe": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Exact position": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -2513,16 +2927,34 @@
     "section": "",
     "group": ""
   },
-  "Faded avatars show players who mainly run a different build.": {
+  "Failed Hint": {
+    "breadcrumb": "HUD / Abilities",
+    "tab": "HUD",
+    "section": "Abilities",
+    "group": ""
+  },
+  "Failed to load build": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
-  "Failed Hint": {
-    "breadcrumb": "HUD / Abilities",
-    "tab": "HUD",
-    "section": "Abilities",
+  "Failed to load player data": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Failed to load player data, retrying in {seconds}s": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Failed to load rank\nretrying in {seconds}s": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Failed to queue save request.": {
@@ -2537,13 +2969,7 @@
     "section": "",
     "group": ""
   },
-  "Favourites": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
-  "Favourites: {count}": {
+  "Favorites": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -2555,16 +2981,16 @@
     "section": "Testing & Diagnostics",
     "group": ""
   },
+  "Feb": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Fighting Game": {
     "breadcrumb": "Healthbar / Player",
     "tab": "Healthbar",
     "section": "Player",
-    "group": ""
-  },
-  "Filter by leaderboard region.": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
     "group": ""
   },
   "Filters": {
@@ -2598,6 +3024,12 @@
     "group": ""
   },
   "First Spawns": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Fix": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -2663,6 +3095,18 @@
     "section": "",
     "group": ""
   },
+  "Force resync": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Force resync?": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Forcibly hides testing tools at all times.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -2670,6 +3114,12 @@
     "group": ""
   },
   "Forcibly shows testing tools at all times.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Forcing a resync": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -2727,6 +3177,12 @@
     "breadcrumb": "Overlay / Keyboard",
     "tab": "Overlay",
     "section": "Keyboard",
+    "group": ""
+  },
+  "Full contents": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Game & Interface": {
@@ -2999,6 +3455,12 @@
     "section": "",
     "group": ""
   },
+  "Hero match count": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Hero on Load or Save": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -3233,7 +3695,7 @@
     "section": "",
     "group": ""
   },
-  "High Elo": {
+  "High MMR": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -3323,6 +3785,18 @@
     "section": "Minimap",
     "group": ""
   },
+  "How likely a build is to be trustworthy, based on:": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "How many of the build's items have a note": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "How much icons will shrink when overlapping with others.": {
     "breadcrumb": "Console / Minimap",
     "tab": "Console",
@@ -3395,7 +3869,19 @@
     "section": "In-Game Benchmarks",
     "group": ""
   },
+  "If [[Auto-queue build]] is enabled in Deadlock's settings, Deadlock will automatically add your active build's items to the quickbuy queue at the start of a match. It also regenerates your quickbuy queue if you change your build within the first 20 seconds of a match.\nWhen [[Requeue quickbuy]] is set to [[On update]] or [[On change]], Better Build Browser will extend this behavior to continue for the entire match.\n- [[On update]] replaces the queue only when your active build is updated via [[Build updates]].\n- [[On change]] replaces the queue when you change your active build, including whenever [[On update]] would have replaced it.\nIf [[Auto-queue build]] is disabled in Deadlock's settings, [[Requeue quickbuy]] will do nothing.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "If saving stalls, open your shop.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "If the game client and the site ever fall out of sync, use this [[slot:button]]": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -3408,6 +3894,18 @@
     "group": ""
   },
   "If you encounter issues, need help, or have any feedback join the Discord.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "If you set this to [[Fix]], the contents of your clipboard will be cleared every time you:": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "If you set this to [[Full contents]], your clipboard will be cleared every time you:": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -3480,6 +3978,24 @@
     "group": ""
   },
   "In Seconds": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "In other regions, players need the MMR of a major region's top {n}.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "In the unmodified build browser and item shop, a category's items can appear cut off or hidden if you are using a different screen resolution to the build's author.\nBetter Build Browser can fix this by letting each category grow to fit all of its items.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "In the unmodified build browser, the items on any build you browse will display the item notes belonging to your active build, instead of the build you're looking at.\nBetter Build Browser can fix this by silently using the game's [[Copy to Clipboard]] button, which DOES have the correct notes.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -3635,19 +4151,37 @@
     "section": "",
     "group": ""
   },
+  "Item notes bug": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Items": {
     "breadcrumb": "Customize",
     "tab": "Customize",
     "section": "",
     "group": ""
   },
-  "Items gone: {count}": {
+  "Jan": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
   "Japanese": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Jul": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Jun": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -3725,19 +4259,43 @@
     "section": "Meta Settings",
     "group": ""
   },
+  "Languages marked [[slot:machine]] are machine translated. This is not ideal, and I apologise if some things are mistranslated or unnatural. If you would like to contribute to translations, please contact me via the [[slot:about]] page.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Large": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
-  "Last updated: {date}": {
+  "Last 14 days": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
-  "Last used": {
+  "Last played by the author {n, plural, one {# day} other {# days}} ago,\nnot run by other players": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Last played by the author {n, plural, one {# day} other {# days}} ago,\nonly run by {players, plural, one {# other player} other {# other players}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Last updated {n, plural, one {# day} other {# days}} ago,\nnot run by other players": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Last updated {n, plural, one {# day} other {# days}} ago,\nonly run by {players, plural, one {# other player} other {# other players}}": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -3750,12 +4308,6 @@
     "group": ""
   },
   "Lavender": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
-  "Leaderboard players, Night Shift players and hand-picked accounts.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -3815,18 +4367,6 @@
     "section": "",
     "group": ""
   },
-  "Live build data · Just updated": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
-  "Live build data · Updated {count} min ago": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
   "Live preview is available in a match or sandbox. Close other visual tools and try again.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -3845,25 +4385,13 @@
     "section": "",
     "group": ""
   },
-  "Loading builds…": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
-  "Loading live build data…": {
+  "Loading from an in-game mirror...": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
   "Loading personal presets...": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
-  "Loading {build}…": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -3876,6 +4404,12 @@
     "group": ""
   },
   "Lock dragging": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Looking for your sync key…": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -3894,6 +4428,12 @@
     "group": ""
   },
   "Low Stamina Popup": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "MMR": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -3941,6 +4481,12 @@
     "section": "Minimap",
     "group": ""
   },
+  "Making sure your active build hasn't changed": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Manifest Report": {
     "breadcrumb": "Dev / Testing & Diagnostics",
     "tab": "Dev",
@@ -3953,6 +4499,12 @@
     "section": "Testing & Diagnostics",
     "group": ""
   },
+  "Manual": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Map References": {
     "breadcrumb": "Customize",
     "tab": "Customize",
@@ -3960,6 +4512,12 @@
     "group": ""
   },
   "Map Tint": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Mar": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -4025,6 +4583,18 @@
     "section": "",
     "group": ""
   },
+  "Maxed first": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Maxed first column": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Maximum Items": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -4035,6 +4605,18 @@
     "breadcrumb": "Crosshair / Ammo",
     "tab": "Crosshair",
     "section": "Ammo",
+    "group": ""
+  },
+  "May": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "May be inaccurate if the build was updated very recently": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Measure Scheduler polls and FindChildTraverse calls for 10 seconds with current settings. Native panel visits and FPS are unavailable.": {
@@ -4253,12 +4835,6 @@
     "section": "",
     "group": ""
   },
-  "Most used": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
   "Move HUD elements on screen and edit their colors. Save keeps changes; Cancel discards the draft.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -4337,6 +4913,12 @@
     "section": "Testing & Diagnostics",
     "group": ""
   },
+  "My Builds": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "My config": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -4349,7 +4931,25 @@
     "section": "",
     "group": ""
   },
+  "NA": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Names only": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Neutral Camps": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Never": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -4385,12 +4985,6 @@
     "section": "",
     "group": ""
   },
-  "Newest": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
   "Next": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -4403,13 +4997,13 @@
     "section": "Top Bar",
     "group": ""
   },
-  "No builds found for this hero in the last {days} days.": {
+  "No builds found": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
-  "No builds match these filters.": {
+  "No changes to the hero or the build's items since the build was last updated, all items in the build are still in the game": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -4433,7 +5027,7 @@
     "section": "",
     "group": ""
   },
-  "No longer in the shop: {items}": {
+  "No one in the player pool has updated or played a build for this hero lately": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -4457,7 +5051,25 @@
     "section": "",
     "group": ""
   },
+  "No player pool selected": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "No presets found.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "No region or player pool selected": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "No region selected": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -4505,6 +5117,18 @@
     "section": "",
     "group": ""
   },
+  "North America": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Not run by [[pill:who]] players in the last {days, plural, one {# day} other {# days}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Note": {
     "breadcrumb": "Audio / Announcer",
     "tab": "Audio",
@@ -4517,10 +5141,40 @@
     "section": "Announcer",
     "group": ""
   },
+  "Notes coverage": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Notes coverage column": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Nothing is left to clean up.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Notify your teammates in chat about how close you are to a quickbuy purchase.": {
     "breadcrumb": "Shop / Quick Buy",
     "tab": "Shop",
     "section": "Quick Buy",
+    "group": ""
+  },
+  "Nov": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "OCE": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Objective Damage": {
@@ -4541,7 +5195,25 @@
     "section": "",
     "group": ""
   },
+  "Obscurus": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Observe the HUD; this is not an automatic pass.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Oceania": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Oct": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -4601,6 +5273,18 @@
     "section": "Addons",
     "group": ""
   },
+  "On change": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "On update": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "On-death Games": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -4611,12 +5295,6 @@
     "breadcrumb": "Crosshair / Item Cooldowns",
     "tab": "Crosshair",
     "section": "Item Cooldowns",
-    "group": ""
-  },
-  "Only games where the player bought items from this build count.": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
     "group": ""
   },
   "Only simplifies the shop stats display.": {
@@ -4793,12 +5471,6 @@
     "section": "",
     "group": ""
   },
-  "Patches affecting this build since {date}: {count}": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
   "Per-Hero Popups": {
     "breadcrumb": "Shop / Quick Buy in Shop",
     "tab": "Shop",
@@ -4848,6 +5520,18 @@
     "group": ""
   },
   "Personal preset saved.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Pick [[pill:dlns]] or one of [[pill:tops]], or both": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Pick one or more of [[pill:regions]]": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -4913,12 +5597,6 @@
     "section": "Announcer",
     "group": ""
   },
-  "Played in {count} of the last {total} Night Shift editions.": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
   "Player": {
     "breadcrumb": "Healthbar / Player",
     "tab": "Healthbar",
@@ -4937,19 +5615,7 @@
     "section": "",
     "group": ""
   },
-  "Players in the top {count} of their leaderboard.": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
-  "Players who played at least {count} of the last {total} Night Shift editions.": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
-  "Players: {players} · Games: {games} · Last {days} days": {
+  "Players in the top {n} of a major region ([[pill:first]], [[pill:second]]).": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -5099,6 +5765,36 @@
     "section": "",
     "group": ""
   },
+  "Private builds": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Private builds didn't switch to Full contents": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Private builds didn't switch to Names only": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Private builds sync is now set to Full contents": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Private builds sync is now set to Names only": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Profile and Profile Card": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -5112,6 +5808,18 @@
     "group": ""
   },
   "Properties": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Public": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Publishing the verification build": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -5195,6 +5903,12 @@
     "section": "",
     "group": ""
   },
+  "Quickbuy queue updated": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Quiet": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -5226,6 +5940,12 @@
     "group": ""
   },
   "Range": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Ranked": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -5471,7 +6191,7 @@
     "section": "",
     "group": ""
   },
-  "Removed from favourites.": {
+  "Removed from Favorites": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -5513,6 +6233,12 @@
     "section": "Testing & Diagnostics",
     "group": ""
   },
+  "Report a bug": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Reposition": {
     "breadcrumb": "Shop / Quick Buy in Shop",
     "tab": "Shop",
@@ -5528,6 +6254,18 @@
   "Request a custom feature or preset": {
     "breadcrumb": "Support",
     "tab": "Support",
+    "section": "",
+    "group": ""
+  },
+  "Requeue quickbuy": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Reruns the initial sync process.\nNot needed unless your in-game [[tab:my]] and the site's [[tab:my]] are out of sync.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -5618,6 +6356,24 @@
   "Restores the legacy removed duration bars for abilities.": {
     "breadcrumb": "HUD",
     "tab": "HUD",
+    "section": "",
+    "group": ""
+  },
+  "Resync didn't finish": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Resync was canceled because {reason, select, left {you left the Hideout} queue {you joined a queue} party {you joined a party} start {it didn't start in time} slow {it took too long} pickerClose {the hero picker didn't close} pickerOpen {the hero picker didn't open} pickerEmpty {the hero picker didn't show any heroes} notInPicker {{hero} wasn't in the hero picker} noSwitch {Better Build Browser couldn't switch to {hero}} unknownHero {Better Build Browser doesn't know {hero} yet} favNotOpened {one of {hero}'s favorited builds didn't open} listSlow {{hero}'s builds didn't load in time} other {something went wrong}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Resyncing…": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -5813,6 +6569,18 @@
     "section": "",
     "group": ""
   },
+  "Run by {players, plural, one {# player} other {# players}} in {games, plural, one {# match} other {# matches}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Run by {players, plural, one {# player} other {# players}}[[slot:sum]] in {games, plural, one {# match} other {# matches}} in the last {days, plural, one {# day} other {# days}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Run complete. Press New Run.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -5862,6 +6630,12 @@
     "group": ""
   },
   "Russian": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "SA": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -5999,6 +6773,18 @@
     "section": "",
     "group": ""
   },
+  "Saving your new sync key": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Saving your sync key": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Scale": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -6018,6 +6804,12 @@
     "group": ""
   },
   "Schema {schema} | clamped={clamped} | unknown={unknown}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Score": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -6107,7 +6899,19 @@
     "section": "",
     "group": ""
   },
+  "Sep": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Set as Default": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Set as active build": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -6206,6 +7010,12 @@
   "Shop Stats": {
     "breadcrumb": "Customize",
     "tab": "Customize",
+    "section": "",
+    "group": ""
+  },
+  "Show": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -6332,6 +7142,12 @@
   "Show Title": {
     "breadcrumb": "Overlay",
     "tab": "Overlay",
+    "section": "",
+    "group": ""
+  },
+  "Show [[pill:bot]] builds": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -6779,25 +7595,7 @@
     "section": "",
     "group": ""
   },
-  "Sort by author rank and trusted player usage.": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
-  "Sort by games played by trusted players, with more weight for recent games.": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
-  "Sort by when a trusted player last used the build.": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
-  "Sort by when the build was last updated.": {
+  "Something went wrong, try again later": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -6819,6 +7617,12 @@
     "breadcrumb": "Audio / Announcer",
     "tab": "Audio",
     "section": "Announcer",
+    "group": ""
+  },
+  "South America": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Spacing": {
@@ -6890,6 +7694,18 @@
   "Spirit Resist": {
     "breadcrumb": "Crosshair",
     "tab": "Crosshair",
+    "section": "",
+    "group": ""
+  },
+  "Split": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Split [[tab:my]]": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -6975,6 +7791,12 @@
     "breadcrumb": "Minimap / Map References",
     "tab": "Minimap",
     "section": "Map References",
+    "group": ""
+  },
+  "Still looking for your sync key, try again in a moment": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "Stop": {
@@ -7115,13 +7937,145 @@
     "section": "",
     "group": ""
   },
+  "Switch": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Switch to Full contents?": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Switch to Names only?": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Switch to the advanced item cooldown mode with in-menu filters.": {
     "breadcrumb": "Crosshair / Item Cooldowns",
     "tab": "Crosshair",
     "section": "Item Cooldowns",
     "group": ""
   },
+  "Switching [[Private builds]] to [[Full contents]]…": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Switching [[Private builds]] to [[Names only]]…": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Switching to Full contents": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Switching to Names only": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Switching to Skyrunner...": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Sync": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Sync [[tab:my]]": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Sync didn't turn off": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Sync didn't turn on": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Sync is now off": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Sync is now on": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Sync is off already": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Sync is on already": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Sync is on, but...": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Sync is up to date": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Sync setup was canceled because a queue started": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Sync setup was canceled because you joined a party": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Sync setup was canceled because you left the Hideout": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Sync setup was canceled because your hero changed": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Sync with builds.blackmore.academy": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -7154,6 +8108,12 @@
   "Team Average Rank": {
     "breadcrumb": "Customize",
     "tab": "Customize",
+    "section": "",
+    "group": ""
+  },
+  "Telling builds.blackmore.academy about your choice": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
     "section": "",
     "group": ""
   },
@@ -7223,31 +8183,25 @@
     "section": "Unsecured Plus",
     "group": ""
   },
-  "That build is already active.": {
+  "The ability the build maxes first": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
-  "The author regularly picks {hero} in Night Shift.": {
+  "The author isn't a [[pill:who]] player": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
-  "The build feed reported an error.": {
+  "The build wasn't found, it may have been deleted or made private": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
-  "The build feed sent an incomplete response.": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
-  "The build feed took too long to respond.": {
+  "The check couldn't be started": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -7290,6 +8244,54 @@
     "group": ""
   },
   "The editor could not open. Close other visual tools and try again.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "The full privacy policy is at [[builds.blackmore.academy/privacy]].": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "The game client couldn't apply the build": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "The game client couldn't find the build": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "The game client couldn't get the build": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "The game client didn't say which Steam account is in use": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "The game's build servers are busy, try again in a moment": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "The game's build servers didn't answer": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "The hero check was canceled because {reason, select, left {you left the Hideout} queue {you joined a queue} party {you joined a party} start {it didn't start in time} slow {it took too long} pickerClose {the hero picker didn't close} pickerOpen {the hero picker didn't open} pickerEmpty {the hero picker didn't show any heroes} notInPicker {{hero} wasn't in the hero picker} noSwitch {Better Build Browser couldn't switch to {hero}} unknownHero {Better Build Browser doesn't know {hero} yet} favNotOpened {one of {hero}'s favorited builds didn't open} listSlow {{hero}'s builds didn't load in time} other {something went wrong}}.\nUse [[button:resync]] to finish setting up [[Sync]].": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -7361,7 +8363,19 @@
     "section": "",
     "group": ""
   },
+  "The process stopped responding": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "The quickbuy summary uses the active quickbuy script and its parent layout. It has no separate persistent customization settings.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "The shared data is NOT used for build usage statistics and NOT shared with third parties. The [[Run by]] usage data used to rank the [[tab:mmr]] build lists is sourced from the data Valve provides when spectating a match or watching a replay, NEVER from data you share with the mod.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -7401,6 +8415,12 @@
     "breadcrumb": "Overlay / Unsecured Plus",
     "tab": "Overlay",
     "section": "Unsecured Plus",
+    "group": ""
+  },
+  "The verification build couldn't be deleted. It will be cleaned up automatically when it is safe to do so.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "The world background blur effect behind the shop menu.": {
@@ -7457,7 +8477,13 @@
     "section": "",
     "group": ""
   },
-  "This build is listed because trusted players run it.": {
+  "This build doesn't max any ability": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "This build has no ability point order": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -7470,6 +8496,12 @@
     "group": ""
   },
   "This element is not visible in the current HUD.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "This feature allows you to change which builds appear in your [[tab:my]] tab remotely by accessing builds.blackmore.academy from any phone or web browser. It works even if Deadlock isn't open.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -7505,7 +8537,19 @@
     "section": "",
     "group": ""
   },
+  "This player's stats are private on deadlock-api": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "This section is already on by default.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "This will take about [[{about}]].": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -7577,7 +8621,13 @@
     "section": "Base",
     "group": ""
   },
-  "Today": {
+  "To delete all the data Better Build Browser has shared with the site, set [[Sync ]][[tab:my]] to [[Off]] or head to [[builds.blackmore.academy/account]] and press [[Delete my data]].": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Toggle Favorite Build": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -7601,12 +8651,6 @@
     "section": "Shop",
     "group": ""
   },
-  "Top 100": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
   "Top Bar": {
     "breadcrumb": "Customize",
     "tab": "Customize",
@@ -7626,6 +8670,12 @@
     "group": ""
   },
   "Top Bar Plus": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Top {n}": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -7709,7 +8759,13 @@
     "section": "",
     "group": ""
   },
-  "Trusted": {
+  "Try adjusting your filters": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Try not to touch your mouse or keyboard": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -7722,6 +8778,54 @@
     "group": ""
   },
   "Turkish": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Turn off": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Turn on": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Turn sync off?": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Turn sync on?": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Turning sync off": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Turning sync off…": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Turning sync on": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Turning sync on…": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -7799,24 +8903,6 @@
     "section": "",
     "group": ""
   },
-  "Unknown author": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
-  "Unknown item": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
-  "Unknown player": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
   "Unsecured Plus": {
     "breadcrumb": "Overlay",
     "tab": "Overlay",
@@ -7842,6 +8928,12 @@
     "group": ""
   },
   "Unsupported settings code. Update QOLLOCK and try again.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Up to date": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -7889,7 +8981,7 @@
     "section": "",
     "group": ""
   },
-  "Use Build": {
+  "Use": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -7937,7 +9029,31 @@
     "section": "Game & Interface",
     "group": ""
   },
+  "Uses your clipboard": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "V2 enemy healthbar enhancements.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Valve": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Verifying with Valve": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Version {version} was found but couldn't be applied": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -8087,7 +9203,19 @@
     "section": "",
     "group": ""
   },
-  "Waiting for the game's build list…": {
+  "Waiting for Valve to list the verification build": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Waiting for the servers to become available": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Waiting for your answer in the popup…": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -8123,6 +9251,12 @@
     "section": "",
     "group": ""
   },
+  "Website": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Welcome to QOL Lock": {
     "breadcrumb": "Support",
     "tab": "Support",
@@ -8141,16 +9275,100 @@
     "section": "",
     "group": ""
   },
+  "When enabled, Better Build Browser will replicate your [[tab:my]] on [[builds.blackmore.academy]] and allow you to modify your in-game active and favorited builds via the site, even if Deadlock isn't open.\nIt does not send the contents of your private builds by default.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "When enabled, Better Build Browser will share the following data with the site:\n1. your Steam ID,\n2. your active and favorited builds,\n3. your private builds' names, IDs, and last-updated times, and\n4. if [[Private builds]] is set to [[Full contents]], the contents of your private builds.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "When enabled, builds from accounts that mostly publish builds from build or stats sites are shown. Always on for [[tab:my]].": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "When enabled, hovering an author on their build's row opens a card with their rank, activity, most played heroes, DLNS results, and more. Always on for [[tab:mmr]].": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "When enabled, the author's rank badge is shown before their name. This won't do anything unless [[Author names]] is also enabled.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "When enabled, the build's author will be shown under the build's name in the build list. Always on for [[tab:mmr]].": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "When enabled, your [[tab:my]] tab will be separated into two categories, [[{favorites}]] and [[{myBuilds}]].": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "When set to [[Full contents]], [[Sync ]][[tab:my]] will also replicate the contents of your private builds on [[builds.blackmore.academy]] by silently using the game's [[Copy to Clipboard]] button.\nThis does not allow other players to see the contents of your private builds.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "When set to [[Show]], the [[tab:mmr]] list shows each build's percentage of annotated items.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "When set to [[Show]], the [[tab:mmr]] list shows which ability each build maxes first.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "When the author last updated the build": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "When two items are set to the same slot, the newest purchase takes it. Off: the item already there keeps it.": {
     "breadcrumb": "Shop / Shop Stats",
     "tab": "Shop",
     "section": "Shop Stats",
     "group": ""
   },
+  "Whether to use the recent match count or the all\ntime match count for these [[slot:arrow]] [[pill:example]]": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Whether to use the recent match count or the all\ntime match count for these [[slot:arrow]] [[pill:example]]\nTitle win counts (e.g. the 14W above) always use the all time count.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "Which events cause a sound to play. Camps are one time, Buff is every 5 minutes.": {
     "breadcrumb": "Audio / Announcer",
     "tab": "Audio",
     "section": "Announcer",
+    "group": ""
+  },
+  "Which players ran which builds in the last {days, plural, one {# day} other {# days}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
     "group": ""
   },
   "White": {
@@ -8172,6 +9390,12 @@
     "group": ""
   },
   "Working...": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Working…": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -8213,7 +9437,31 @@
     "section": "",
     "group": ""
   },
+  "You haven't created any {hero} builds": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "You win.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Your active build changed before the check finished": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Your network has been deprioritized due to unusual activity, so this will take about [[{about}]].": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "Your sync key is no longer valid, turn sync on again": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -8249,7 +9497,61 @@
     "section": "",
     "group": ""
   },
+  "[[pill:dlns]] or [[pill:tops]]": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "[[pill:top]] or [[pill:dlns]]": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "[[slot:builds]] and [[slot:home]]": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "a more up-to-date list is ready, press refresh list": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "actionbutton": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "aka {steamName}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "any private or public build you are the author of.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "build {build} no longer exists": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "build {id}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "builds.blackmore.academy didn't respond in time, try again later": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -8261,7 +9563,43 @@
     "section": "",
     "group": ""
   },
+  "by paul lock": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "cancel": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "check for updates": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "checked just now": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "checking for updates": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "click here": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "close the build browser, but only if one of your private builds changed.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -8303,13 +9641,205 @@
     "section": "",
     "group": ""
   },
+  "failed to add {build} to [[My Builds]]": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "failed to check for updates": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "failed to identify selected hero, retrying {retry}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "failed to load build {build}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "failed to load your published builds, retrying {retryIn}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "failed to refresh {failed}, showing list from {when}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "failed to remove {build} from [[My Builds]]": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "failed to use build {build}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "force resync": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "global rank": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "hasn't played {hero} in the last {days} days": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "how often the author has played the hero recently": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "how outdated the build is, unless it's still widely used": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "identifying selected hero": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "info": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
+  "just now": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "last\nplayed": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "last played": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "last won": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "last won (#{edition})": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "leave party": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "loading a more up-to-date list": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "loading your published builds": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "loading your published builds, {have} of {total}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "matches": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "matches\n({days}d)": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "matches, all time": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "matches, {days} days": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "more settings": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "multitoggle": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "never": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "now": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "now using v{version}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "ok": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -8327,13 +9857,175 @@
     "section": "",
     "group": ""
   },
+  "reconnecting to {host}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "refresh list": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "refreshed {date}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "refreshed {when}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "refreshing": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "region rank": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "retrying {retry}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "s": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
+  "save a build in the build editor, or": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "starting": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "success": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "successfully added {build} to [[My Builds]]": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "successfully removed {build} from [[My Builds]]": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "switch this setting to [[Full contents]],": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "the author's MMR and Night Shift titles": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "the number of recent matches [[pill:who]] players\nhave run this build, weighted by each player's MMR, titles, and familiarity with the hero": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "today": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "trying {host} again now": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "trying {host} again {retry}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "unknown": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "unranked": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "up to date": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "usually runs a private build": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "version {from} » {to}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "version {version}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "view any non-active build in the build browser (once per build per session).": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "v{version}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "v{version} couldn't be applied": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "v{version}, {age}": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -8351,31 +10043,139 @@
     "section": "",
     "group": ""
   },
-  "{count}d": {
+  "your active build, favorited builds, and Valve's default builds.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
-  "{count}k": {
+  "{busy, select, little {The servers are a little busy} other {The servers are very busy}}, so this will take about [[{about}]].": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
-  "{count}m": {
+  "{count, plural, =1 {Try [[pill:last]]} other {Try [[pill:rest]] or [[pill:last]]}}": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
-  "{hero} is one of the author's top heroes on the leaderboard.": {
+  "{count, plural, one {# match} other {# matches}} with it in the last {days} days": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
-  "{item} · Changes: {count} · {date}": {
+  "{count, plural, one {A leftover build will be cleaned up automatically when it is safe to do so.} other {# leftover builds will be cleaned up automatically when it is safe to do so.}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{count, plural, one {The game client couldn't delete the build} other {The game client couldn't delete the builds}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{date}, {hours}:{minutes}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{days, plural, =0 {today} =1 {yesterday} other {{days}d ago}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{days} days": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{day} {month}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{day} {month} {year}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{ended, select, yes {{reason}\n{note}} other {{reason}.\n{note}}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{games, plural, one {# match} other {# matches}} in {days, plural, one {# day} other {# days}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{games, plural, one {# match} other {# matches}} in {days, plural, one {# day} other {# days}}, {night} in DLNS": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{hero} is one of their heroes": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{hours, plural, one {# hour} other {# hours}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{hours, plural, one {checked # hr ago} other {checked # hr ago}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{hours}h {minutes}m left": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{item},": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{item}, and": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{item}.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{kind, select, usual {usually runs [[slot:build]]} other {sometimes runs [[slot:build]]}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{kind, select, usual {usually runs this build} other {sometimes runs this build}}": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -8393,19 +10193,277 @@
     "section": "",
     "group": ""
   },
-  "{percent}% bought from this build": {
+  "{minutes, plural, one {# minute} other {# minutes}}": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
-  "{player} · Games: {games} · Last played: {date}": {
+  "{minutes, plural, one {checked # min ago} other {checked # min ago}}": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
     "group": ""
   },
-  "{reason} Click to retry.": {
+  "{minutes}m {seconds}s left": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{mirror, select, yes {via an in-game mirror} other {via {host}}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{mirror, select, yes {waiting for an in-game mirror} other {waiting for {host}}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{month} ’{year}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n, plural, one {# Night Shift title} other {# Night Shift titles}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n, plural, one {# change to the hero or the build's items since the build was last updated} other {# changes to the hero or the build's items since the build was last updated}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n, plural, one {# change} other {# changes}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n, plural, one {# item in the build is no longer in the game} other {# items in the build are no longer in the game}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n, plural, one {# item no longer in the game} other {# items no longer in the game}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n, plural, one {Players and staff with at least # Deadlock Night Shift title.} other {Players and staff with at least # Deadlock Night Shift titles.}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n, plural, one {loading # missing part} other {loading # missing parts}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n, plural, one {match} other {matches}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n, plural, one {more player} other {more players}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n, plural, other {analyzed}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n, plural, other {not analyzed}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{night, plural, one {# match} other {# matches}} in DLNS": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{notes, plural, one {# change} other {# changes}} in {patches, plural, one {# patch} other {# patches}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n} hr ago": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n} min ago": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n}%": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n}d": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n}d ago": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n}h": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n}h ago": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n}m": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n}m ago": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n}mo": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n}mo ago": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n}w ago": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n}y": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{n}y ago": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{points} MMR": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{points}+": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{points}+ MMR": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{rank} {sub}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{required, select, yes {v{version} required} other {v{version} available}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{role, select, coach {COACH} analyst {ANALYST} other {{role}}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{role, select, coach {last coached (#{edition})} analyst {last analyzed (#{edition})} other {last played (#{edition})}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{role, select, coach {last coached} analyst {last analyzed} other {last played}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{role, select, coach {{editions, plural, one {edition coached} other {editions coached}}} analyst {{editions, plural, one {edition analyzed} other {editions analyzed}}} other {{editions, plural, one {edition played} other {editions played}}}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{seconds, plural, one {# second} other {# seconds}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{seconds}s left": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{started, select, yes {New season} other {Season ended}}, this player's MMR is frozen {until, select, date {until {end}} late {a little longer} other {until two weeks into the next season}}.": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{started, select, yes {{next} started on {start}.} other {{season} has ended.}} To preserve build list quality, high MMR players from {season} will have their MMR frozen {until, select, date {until {end}} late {a little longer} other {until two weeks into the next season}}.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -8423,7 +10481,103 @@
     "section": "",
     "group": ""
   },
+  "{titles, plural, one {title won} other {titles won}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{titles}W": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{total, plural, one {{n} of # item has a note} other {{n} of # items have a note}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{unit, select, min {in {n} min} other {in {n}s}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{wait, select, s {Can't connect to {host}, retrying in {n}s} min {Can't connect to {host}, retrying in {n} min} other {Can't connect to {host}}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{wait, select, s {Failed to identify selected hero, retrying in {n}s} min {Failed to identify selected hero, retrying in {n} min} other {Failed to identify selected hero}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{wait, select, s {Failed to load builds, retrying in {n}s} min {Failed to load builds, retrying in {n} min} other {Failed to load builds}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{wait, select, s {Failed to load heroes, retrying in {n}s} min {Failed to load heroes, retrying in {n} min} other {Failed to load heroes}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{what, select, heroes {failed to load heroes, retrying {retry}} other {failed to load builds, retrying {retry}}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{what, select, heroes {loading heroes, part {part} of {parts}} playerData {loading player data, part {part} of {parts}} other {loading builds, part {part} of {parts}}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{what, select, heroes {loading heroes} playerData {loading player data} other {loading builds}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{what, select, registry {loading player data, {got} KB} other {loading builds, {got} KB}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{what, select, registry {loading player data, {got} of {total} KB} other {loading builds, {got} of {total} KB}}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{what}: {name}": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "{wins}W": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
   "°": {
+    "breadcrumb": "Settings",
+    "tab": "Settings",
+    "section": "",
+    "group": ""
+  },
+  "×{games}": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
