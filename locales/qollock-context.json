@@ -53,12 +53,6 @@
     "section": "",
     "group": ""
   },
-  "15 Hz": {
-    "breadcrumb": "Config / Game & Interface",
-    "tab": "Config",
-    "section": "Game & Interface",
-    "group": ""
-  },
   "16:10 Support": {
     "breadcrumb": "HUD / HUD Controls",
     "tab": "HUD",
@@ -89,12 +83,6 @@
     "section": "",
     "group": ""
   },
-  "30 Hz": {
-    "breadcrumb": "Config / Game & Interface",
-    "tab": "Config",
-    "section": "Game & Interface",
-    "group": ""
-  },
   "3rd": {
     "breadcrumb": "Audio",
     "tab": "Audio",
@@ -105,12 +93,6 @@
     "breadcrumb": "HUD / HUD Controls",
     "tab": "HUD",
     "section": "HUD Controls",
-    "group": ""
-  },
-  "60 Hz": {
-    "breadcrumb": "Config / Game & Interface",
-    "tab": "Config",
-    "section": "Game & Interface",
     "group": ""
   },
   "65%": {
@@ -2939,12 +2921,6 @@
     "section": "",
     "group": ""
   },
-  "FPS Gain:": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
   "FPS Impact:": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -3345,18 +3321,6 @@
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
-    "group": ""
-  },
-  "HUD Optimization": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
-  "HUD Refresh Rate Cap": {
-    "breadcrumb": "Config / Game & Interface",
-    "tab": "Config",
-    "section": "Game & Interface",
     "group": ""
   },
   "HUD changes applied, but saving failed. Retry save or close.": {
@@ -4517,12 +4481,6 @@
     "section": "",
     "group": ""
   },
-  "Lower HUD Rate": {
-    "breadcrumb": "Config / Game & Interface",
-    "tab": "Config",
-    "section": "Game & Interface",
-    "group": ""
-  },
   "MMR": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -4716,9 +4674,9 @@
     "group": ""
   },
   "Medium": {
-    "breadcrumb": "Config / Game & Interface",
-    "tab": "Config",
-    "section": "Game & Interface",
+    "breadcrumb": "Overlay",
+    "tab": "Overlay",
+    "section": "",
     "group": ""
   },
   "Medium Camps": {
@@ -4851,12 +4809,6 @@
     "breadcrumb": "Customize",
     "tab": "Customize",
     "section": "",
-    "group": ""
-  },
-  "Minimap Rate": {
-    "breadcrumb": "Config / Game & Interface",
-    "tab": "Config",
-    "section": "Game & Interface",
     "group": ""
   },
   "Minimap Reminder": {
@@ -5322,9 +5274,9 @@
     "group": ""
   },
   "Off": {
-    "breadcrumb": "Config / Game & Interface",
-    "tab": "Config",
-    "section": "Game & Interface",
+    "breadcrumb": "Console / General",
+    "tab": "Console",
+    "section": "General",
     "group": ""
   },
   "Offensive Active": {
@@ -5520,18 +5472,6 @@
     "group": ""
   },
   "Open the shop in game; inspect size, opacity and offsets.": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
-  "Optimization": {
-    "breadcrumb": "Config / Game & Interface",
-    "tab": "Config",
-    "section": "Game & Interface",
-    "group": ""
-  },
-  "Optimize": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -6191,24 +6131,6 @@
     "section": "Minimap",
     "group": ""
   },
-  "Refresh rate for souls, items, abilities and feed.": {
-    "breadcrumb": "Config / Game & Interface",
-    "tab": "Config",
-    "section": "Game & Interface",
-    "group": ""
-  },
-  "Refresh rate for the minimap block (60 Hz recommended).": {
-    "breadcrumb": "Config / Game & Interface",
-    "tab": "Config",
-    "section": "Game & Interface",
-    "group": ""
-  },
-  "Refresh rate for the top bar in combat.": {
-    "breadcrumb": "Config / Game & Interface",
-    "tab": "Config",
-    "section": "Game & Interface",
-    "group": ""
-  },
   "Rejuvenator": {
     "breadcrumb": "Shop",
     "tab": "Shop",
@@ -6360,18 +6282,6 @@
     "group": ""
   },
   "Render image URLs as images.": {
-    "breadcrumb": "Settings",
-    "tab": "Settings",
-    "section": "",
-    "group": ""
-  },
-  "Repaints fixed HUD blocks at 15, 30 or 60 Hz instead of every frame to reduce Panorama CPU load.": {
-    "breadcrumb": "Config / Game & Interface",
-    "tab": "Config",
-    "section": "Game & Interface",
-    "group": ""
-  },
-  "Repaints fixed HUD blocks at 30 or 60 Hz instead of every frame to reduce Panorama CPU load.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
@@ -8853,12 +8763,6 @@
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
-    "group": ""
-  },
-  "Top Bar Rate": {
-    "breadcrumb": "Config / Game & Interface",
-    "tab": "Config",
-    "section": "Game & Interface",
     "group": ""
   },
   "Top {n}": {
