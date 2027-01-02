@@ -4925,12 +4925,6 @@
     "section": "Overlays",
     "group": ""
   },
-  "Moves the Mid Boss timer onto the bridge area of the minimap.": {
-    "breadcrumb": "Minimap / Overlays",
-    "tab": "Minimap",
-    "section": "Overlays",
-    "group": ""
-  },
   "Moves the element horizontally.": {
     "breadcrumb": "Settings",
     "tab": "Settings",
@@ -5319,12 +5313,6 @@
     "breadcrumb": "Settings",
     "tab": "Settings",
     "section": "",
-    "group": ""
-  },
-  "On Mid Boss": {
-    "breadcrumb": "Minimap / Overlays",
-    "tab": "Minimap",
-    "section": "Overlays",
     "group": ""
   },
   "On change": {
